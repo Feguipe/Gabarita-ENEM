@@ -1,5 +1,611 @@
 [
   {
+    "id": "tema-1796682316090-desafios-para-o-combate-aos-incendios-subterraneos-e-preserv",
+    "tema": "Desafios para o combate aos incêndios subterrâneos e preservação da Amazônia",
+    "areaFoco": "meio_ambiente",
+    "palavrasChave": [
+      "incêndios subterrâneos",
+      "Amazônia",
+      "meio ambiente",
+      "mudanças climáticas",
+      "preservação"
+    ],
+    "textosMotivadores": [
+      {
+        "rotulo": "Texto I",
+        "conteudo": "As queimadas que assolam a floresta amazônica têm apresentado características cada vez mais complexas. Além dos tradicionais focos na superfície, equipes de combate ao fogo relatam o crescimento alarmante de incêndios subterrâneos, que persistem debaixo da camada de matéria orgânica e turfa, dificultando a localização e a extinção definitiva das chamas e gerando densas nuvens de fumaça que encobrem grandes centros urbanos da região norte."
+      },
+      {
+        "rotulo": "Texto II",
+        "conteudo": "Especialistas ambientais apontam que a combinação entre períodos prolongados de seca severa, decorrentes de alterações climáticas globais, e a degradação contínua da cobertura vegetal cria um cenário propício para que o solo da floresta se torne altamente inflamável. Essa dinâmica compromete a biodiversidade local, destrói estoques milenares de carbono acumulados no solo e ameaça diretamente a saúde pública das populações que habitam o entorno das áreas afetadas."
+      },
+      {
+        "rotulo": "Texto III",
+        "conteudo": "O enfrentamento aos desastres ambientais na Amazônia exige o aprimoramento constante das estratégias de fiscalização e das tecnologias utilizadas pelas agências governamentais de proteção ambiental. A superação de obstáculos logísticos e operacionais, como o combate a incêndios de difícil acesso que ocorrem longe da superfície, demanda investimentos robustos em pesquisa científica, capacitação profissional e integração entre diferentes esferas de poder público."
+      }
+    ],
+    "comando": "A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema \"Desafios para o combate aos incêndios subterrâneos e preservação da Amazônia\", apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista.",
+    "origem": {
+      "fonte": "Folha - Ambiente",
+      "titulo": "Fogo subterr�neo dificulta combate a inc�ndios na floresta amaz�nica",
+      "url": "https://redir.folha.com.br/redir/online/ambiente/rss091/*https://www1.folha.uol.com.br/ambiente/2026/12/fogo-subterraneo-dificulta-combate-a-incendios-na-floresta-amazonica.shtml"
+    },
+    "geradoEm": "2026-12-07T22:25:16.090Z"
+  },
+  {
+    "id": "tema-1796682323295-desafios-para-o-combate-a-crimes-ambientais-e-a-impunidade-n",
+    "tema": "Desafios para o combate a crimes ambientais e à impunidade na Amazônia brasileira",
+    "areaFoco": "meio_ambiente",
+    "palavrasChave": [
+      "Ibama",
+      "Amazônia",
+      "crimes ambientais",
+      "segurança pública",
+      "desmatamento"
+    ],
+    "textosMotivadores": [
+      {
+        "rotulo": "Texto I",
+        "conteudo": "Equipes de fiscalização ambiental que atuam na floresta amazônica enfrentam barreiras severas e intimidações no cotidiano de suas funções. Recentemente, agentes públicos relataram a presença de indivíduos mascarados em áreas de queimadas ilegais, cuja finalidade evidente é obstruir o trabalho de contenção do fogo e proteger interesses criminosos locais."
+      },
+      {
+        "rotulo": "Texto II",
+        "conteudo": "Dados de órgãos de proteção mostram que a Amazônia continua a sofrer com a pressão de atividades predatórias, impulsionadas pela grilagem de terras e pela exploração ilegal de recursos. A impunidade na região debilita o cumprimento das leis ambientais e coloca em risco a vida de servidores públicos que arriscam suas vidas para preservar o bioma."
+      },
+      {
+        "rotulo": "Texto III",
+        "conteudo": "A preservação da Amazônia extrapola a dimensão puramente ecológica, constituindo uma questão de soberania nacional e de sobrevivência climática. A atuação eficaz do Estado na região exige não apenas o envio de contingentes de emergência, mas também uma estratégia permanente de inteligência e segurança para neutralizar redes criminosas estruturadas."
+      }
+    ],
+    "comando": "A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema \"Desafios para o combate a crimes ambientais e à impunidade na Amazônia brasileira\", apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista.",
+    "origem": {
+      "fonte": "Folha - Ambiente",
+      "titulo": "Ibama diz que pessoas encapuzadas impedem combate a inc�ndio na amaz�nia e pede refor�o",
+      "url": "https://redir.folha.com.br/redir/online/ambiente/rss091/*https://www1.folha.uol.com.br/ambiente/2026/12/ibama-diz-que-pessoas-encapuzadas-impedem-combate-a-incendio-na-amazonia-e-pede-reforco.shtml"
+    },
+    "geradoEm": "2026-12-07T22:25:23.295Z"
+  },
+  {
+    "id": "tema-1796682326914-desafios-para-o-enfrentamento-da-crise-climatica-e-seus-impa",
+    "tema": "Desafios para o enfrentamento da crise climática e seus impactos na Amazônia brasileira",
+    "areaFoco": "meio_ambiente",
+    "palavrasChave": [
+      "mudanças climáticas",
+      "Amazônia",
+      "recursos hídricos"
+    ],
+    "textosMotivadores": [
+      {
+        "rotulo": "Texto I",
+        "conteudo": "A intensificação de eventos climáticos extremos tem provocado reduções drásticas no volume de importantes corpos d'água na região amazônica central. O encolhimento acentuado de lagos essenciais para a bacia não apenas compromete a paisagem local, mas também ameaça a integridade de ecossistemas únicos e a estabilidade ambiental de todo o território nacional."
+      },
+      {
+        "rotulo": "Texto II",
+        "conteudo": "Pesquisas científicas e monitoramentos ambientais apontam que secas prolongadas associadas ao fenômeno El Niño aceleram a perda de lâmina d'água em mananciais da Amazônia. Projeções indicam que a continuidade desse cenário eleva o risco de colapso de habitats aquáticos, exigindo esforços conjuntos de conservação e vigilância constante por parte de especialistas e comunidades tradicionais."
+      },
+      {
+        "rotulo": "Texto III",
+        "conteudo": "As populações ribeirinhas e os pescadores artesanais da Amazônia desempenham um papel central na mitigação imediata dos danos causados pela escassez hídrica, atuando no resgate e na proteção de espécies nativas vulneráveis, a exemplo do pirarucu e do peixe-boi. No entanto, a dependência exclusiva de iniciativas comunitárias evidencia a urgência de políticas públicas estruturadas para a adaptação climática na região."
+      }
+    ],
+    "comando": "A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema \"Desafios para o enfrentamento da crise climática e seus impactos na Amazônia brasileira\", apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista.",
+    "origem": {
+      "fonte": "Folha - Ambiente",
+      "titulo": "El Ni�o faz lago no rio Amazonas encolher 70%; pescadores salvam pirarucus e monitoram peixes-boi",
+      "url": "https://redir.folha.com.br/redir/online/ambiente/rss091/*https://www1.folha.uol.com.br/ambiente/2026/12/el-nino-faz-lago-no-rio-amazonas-encolher-70-pescadores-salvam-pirarucus-e-monitoram-peixes-boi.shtml"
+    },
+    "geradoEm": "2026-12-07T22:25:26.914Z"
+  },
+  {
+    "id": "tema-1796682333662-desafios-para-a-preservacao-da-biodiversidade-marinha-e-cost",
+    "tema": "Desafios para a preservação da biodiversidade marinha e costeira no Brasil",
+    "areaFoco": "meio_ambiente",
+    "palavrasChave": [
+      "biodiversidade",
+      "mudanças climáticas",
+      "conservação"
+    ],
+    "textosMotivadores": [
+      {
+        "rotulo": "Texto I",
+        "conteudo": "A mortalidade em massa de animais marinhos tem se tornado um fenômeno alarmante em diversas regiões do planeta. Expedições científicas frequentemente registram centenas de carcaças de mamíferos e peixes encalhadas em praias, cujas mortes estão associadas a fatores como a degradação dos habitats naturais, a poluição dos oceanos e a escassez de recursos alimentares provocada pelas rápidas transformações ambientais."
+      },
+      {
+        "rotulo": "Texto II",
+        "conteudo": "Dados de órgãos ambientais apontam que o litoral brasileiro abriga uma rica diversidade de ecossistemas marinhos, fundamentais para o equilíbrio ecológico e para a economia de comunidades costeiras. No entanto, a exploração desordenada dos recursos naturais, o derramamento de poluentes e o avanço das mudanças climáticas ameaçam diretamente espécies endêmicas e colocam em risco o futuro da vida nos oceanos do país."
+      },
+      {
+        "rotulo": "Texto III",
+        "conteudo": "Especialistas em conservação enfatizam que a proteção da vida marinha exige políticas públicas mais rigorosas e investimentos contínuos em pesquisas científicas. Sem o monitoramento adequado dos impactos antrópicos sobre os oceanos e sem uma fiscalização eficiente nas zonas costeiras, o Brasil corre o risco de perder ecossistemas inteiros antes mesmo que sua importância biológica seja totalmente compreendida."
+      }
+    ],
+    "comando": "A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema \"Desafios para a preservação da biodiversidade marinha e costeira no Brasil\", apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista.",
+    "origem": {
+      "fonte": "Folha - Ambiente",
+      "titulo": "Pesquisadores investigam mortalidade em massa de focas no mar C�spio",
+      "url": "https://redir.folha.com.br/redir/online/ambiente/rss091/*https://www1.folha.uol.com.br/ambiente/2026/12/pesquisadores-investigam-mortalidade-em-massa-de-focas-no-mar-caspio.shtml"
+    },
+    "geradoEm": "2026-12-07T22:25:33.662Z"
+  },
+  {
+    "id": "tema-1796682339977-desafios-para-o-enfrentamento-das-mudancas-climaticas-na-soc",
+    "tema": "Desafios para o enfrentamento das mudanças climáticas na sociedade brasileira",
+    "areaFoco": "meio_ambiente",
+    "palavrasChave": [
+      "mudanças climáticas",
+      "aquecimento global",
+      "sustentabilidade"
+    ],
+    "textosMotivadores": [
+      {
+        "rotulo": "Texto I",
+        "conteudo": "A repetição de recordes térmicos e sequências inéditas de dias com temperaturas médias acima do esperado acende um alerta vermelho sobre a aceleração do aquecimento global. Cientistas apontam que os padrões climáticos tradicionais têm sofrido alterações profundas, o que afeta diretamente o equilíbrio dos ecossistemas terrestres e marinhos. Essa nova realidade impõe urgência na revisão das práticas de emissão de gases de efeito estufa e na adoção de medidas globais e locais de mitigação."
+      },
+      {
+        "rotulo": "Texto II",
+        "conteudo": "Dados recentes de monitoramento ambiental indicam que o Brasil tem registrado eventos climáticos extremos com maior frequência, desde secas prolongadas até chuvas torrenciais concentradas. Segundo especialistas, a falta de planejamento urbano resiliente e a continuidade do desmatamento em biomas essenciais potencializam a vulnerabilidade do país diante das crises térmicas e ambientais, comprometendo tanto a biodiversidade quanto a segurança alimentar da população."
+      },
+      {
+        "rotulo": "Texto III",
+        "conteudo": "A transição para uma economia de baixo carbono e o investimento em energias renováveis são apontados por economistas e ambientalistas como caminhos indispensáveis para conter o avanço do aquecimento global. Contudo, no contexto brasileiro, persistem impasses econômicos e políticos que retardam a implementação de políticas públicas efetivas de sustentabilidade, evidenciando o abismo entre as metas internacionais assumidas e as ações práticas executadas no território nacional."
+      }
+    ],
+    "comando": "A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema \"Desafios para o enfrentamento das mudanças climáticas na sociedade brasileira\", apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista.",
+    "origem": {
+      "fonte": "Folha - Ambiente",
+      "titulo": "Mundo tem sequ�ncia in�dita de 12 dias com temperaturas m�dias acima do esperado",
+      "url": "https://redir.folha.com.br/redir/online/ambiente/rss091/*https://www1.folha.uol.com.br/ambiente/2026/12/mundo-tem-sequencia-inedita-de-12-dias-com-temperaturas-medias-acima-do-esperado.shtml"
+    },
+    "geradoEm": "2026-12-07T22:25:39.977Z"
+  },
+  {
+    "id": "tema-1796682346833-os-impactos-da-inteligencia-artificial-na-ciencia-e-na-socie",
+    "tema": "Os impactos da inteligência artificial na ciência e na sociedade brasileira",
+    "areaFoco": "tecnologia",
+    "palavrasChave": [
+      "inteligência artificial",
+      "ciência",
+      "inovação",
+      "tecnologia"
+    ],
+    "textosMotivadores": [
+      {
+        "rotulo": "Texto I",
+        "conteudo": "A integração de ferramentas baseadas em inteligência artificial tem transformado a rotina de pesquisadores em diversas áreas do conhecimento ao redor do mundo. Tarefas complexas, como a verificação de demonstrações matemáticas e a análise massiva de dados, que antes demandavam anos de trabalho minucioso e esforço humano exaustivo, agora contam com o suporte de sistemas computacionais avançados, otimizando o tempo e expandindo as fronteiras da inovação científica."
+      },
+      {
+        "rotulo": "Texto II",
+        "conteudo": "Especialistas apontam que a automação proporcionada pelos algoritmos inteligentes traz ganhos sem precedentes de produtividade e precisão. Contudo, no contexto de países em desenvolvimento, o acesso a essas tecnologias de ponta ainda é restrito a poucos centros de excelência, o que pode aprofundar desigualdades regionais e educacionais na produção acadêmica e científica nacional."
+      },
+      {
+        "rotulo": "Texto III",
+        "conteudo": "Além dos desafios de infraestrutura e acesso, o avanço veloz da inteligência artificial suscita debates éticos e filosóficos sobre o papel do ser humano na validação do saber. A garantia de que a tecnologia atue como um instrumento complementar ao pensamento crítico — e não como substituta da autonomia intelectual — configura um dos grandes dilemas contemporâneos para a educação e a pesquisa."
+      }
+    ],
+    "comando": "A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema \"Os impactos da inteligência artificial na ciência e na sociedade brasileira\", apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista.",
+    "origem": {
+      "fonte": "Folha - Ciência",
+      "titulo": "IA revoluciona processo adotado por matem�ticos para verificar prova",
+      "url": "https://redir.folha.com.br/redir/online/ciencia/rss091/*https://www1.folha.uol.com.br/ciencia/2026/12/ia-revoluciona-processo-adotado-por-matematicos-para-verificar-prova.shtml"
+    },
+    "geradoEm": "2026-12-07T22:25:46.833Z"
+  },
+  {
+    "id": "tema-1796682352987-os-impactos-da-inteligencia-artificial-e-os-desafios-eticos-",
+    "tema": "Os impactos da inteligência artificial e os desafios éticos na ciência brasileira",
+    "areaFoco": "tecnologia",
+    "palavrasChave": [
+      "inteligência artificial",
+      "ciência",
+      "ética",
+      "direitos autorais",
+      "inovação"
+    ],
+    "textosMotivadores": [
+      {
+        "rotulo": "Texto I",
+        "conteudo": "O avanço vertiginoso das ferramentas de inteligência artificial generativa e de algoritmos avançados tem transformado a rotina de pesquisadores em diversas áreas do conhecimento. No campo científico, essas tecnologias passaram a auxiliar na formulação de hipóteses, na análise massiva de dados e até na resolução de problemas teóricos complexos que antes demandavam décadas de esforço humano, levantando debates sobre os limites da autoria e da colaboração entre humanos e máquinas no cenário contemporâneo."
+      },
+      {
+        "rotulo": "Texto II",
+        "conteudo": "Especialistas em ética tecnológica apontam que a ausência de marcos regulatórios claros sobre o uso de inteligência artificial em pesquisas científicas e produções acadêmicas pode gerar profundas distorções. Questões como a atribuição de créditos autorais, a transparência nos métodos algorítmicos e a concentração de poder tecnológico nas mãos de poucas corporações privadas desafiam as instituições tradicionais de fomento e validação científica em âmbito global e nacional."
+      },
+      {
+        "rotulo": "Texto III",
+        "conteudo": "No contexto brasileiro, a integração da inteligência artificial nas universidades e centros de pesquisa ocorre de forma desigual, refletindo barreiras estruturais como o subfinanciamento da ciência e a exclusão digital. Enquanto o país busca se inserir de maneira competitiva na economia baseada em dados e inovação, torna-se imprescindível debater como democratizar o acesso a essas tecnologias sem desvalorizar o trabalho intelectual humano e a soberania nacional na produção do conhecimento."
+      }
+    ],
+    "comando": "A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema \"Os impactos da inteligência artificial e os desafios éticos na ciência brasileira\", apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista.",
+    "origem": {
+      "fonte": "Folha - Ciência",
+      "titulo": "IA ajudou a solucionar 'grande mist�rio da matem�tica', mas quem fica com pr�mio de US$ 1 milh�o?",
+      "url": "https://redir.folha.com.br/redir/online/ciencia/rss091/*https://www1.folha.uol.com.br/ciencia/2026/12/ia-ajudou-a-solucionar-grande-misterio-da-matematica-mas-quem-fica-com-premio-de-us-1-milhao.shtml"
+    },
+    "geradoEm": "2026-12-07T22:25:52.987Z"
+  },
+  {
+    "id": "tema-1796682359031-desafios-para-a-integracao-etica-da-inteligencia-artificial-",
+    "tema": "Desafios para a integração ética da inteligência artificial na ciência brasileira",
+    "areaFoco": "tecnologia",
+    "palavrasChave": [
+      "inteligência artificial",
+      "pesquisa científica",
+      "brasil",
+      "inovação",
+      "ética"
+    ],
+    "textosMotivadores": [
+      {
+        "rotulo": "Texto I",
+        "conteudo": "O avanço vertiginoso das ferramentas de inteligência artificial tem transformado a dinâmica de pesquisas científicas ao redor do globo. Enquanto áreas como a matemática têm assimilado algoritmos capazes de gerar hipóteses e resolver equações complexas em segundos, pesquisadores de diversos campos enfrentam uma corrida contra o tempo para compreender os limites e o impacto dessa tecnologia na produção do conhecimento humano e na originalidade das descobertas."
+      },
+      {
+        "rotulo": "Texto II",
+        "conteudo": "Especialistas apontam que a automação de análises complexas pode acelerar soluções para enigmas universais, mas também levanta debates sobre a dependência tecnológica. No contexto dos países em desenvolvimento, a escassez de infraestrutura computacional avançada e o investimento limitado em pesquisa ameaçam a soberania científica nacional, criando um abismo na capacidade de competir e inovar frente às potências globais que dominam essas ferramentas."
+      },
+      {
+        "rotulo": "Texto III",
+        "conteudo": "A integração entre tecnologia e ciência exige não apenas investimentos financeiros, mas também diretrizes éticas claras e formação acadêmica adequada. A reflexão sobre o papel do pesquisador humano frente à máquina é fundamental para garantir que o desenvolvimento tecnológico sirva ao bem comum, preserve o pensamento crítico e não aprofunde as desigualdades históricas no acesso ao saber científico dentro da sociedade."
+      }
+    ],
+    "comando": "A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema \"Desafios para a integração ética da inteligência artificial na ciência brasileira\", apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista.",
+    "origem": {
+      "fonte": "Folha - Ciência",
+      "titulo": "IA virou matem�tica de cabe�a para baixo, mas na f�sica efeito pode ser diferente",
+      "url": "https://redir.folha.com.br/redir/online/ciencia/rss091/*https://www1.folha.uol.com.br/ciencia/2026/12/ia-virou-matematica-de-cabeca-para-baixo-mas-na-fisica-efeito-pode-ser-diferente.shtml"
+    },
+    "geradoEm": "2026-12-07T22:25:59.031Z"
+  },
+  {
+    "id": "tema-1796682367736-desafios-para-a-regulacao-e-o-uso-etico-da-inteligencia-arti",
+    "tema": "Desafios para a regulação e o uso ético da inteligência artificial no Brasil",
+    "areaFoco": "tecnologia",
+    "palavrasChave": [
+      "Inteligência Artificial",
+      "Ética",
+      "Regulação",
+      "Sociedade brasileira"
+    ],
+    "textosMotivadores": [
+      {
+        "rotulo": "Texto I",
+        "conteudo": "A rápida expansão das ferramentas de inteligência artificial em diversas esferas do cotidiano tem revelado não apenas avanços impressionantes, mas também falhas operacionais significativas. Erros em cálculos simples, alucinações de dados e imprecisões em tarefas corriqueiras demonstram que essas tecnologias ainda carecem de confiabilidade absoluta, o que pode gerar prejuízos práticos para os usuários desatentos que dependem dessas respostas automatizadas."
+      },
+      {
+        "rotulo": "Texto II",
+        "conteudo": "Especialistas em tecnologia e ciências exatas alertam para o impacto das novas ferramentas algorítmicas na resolução de problemas complexos. Embora sistemas avançados realizem façanhas matemáticas antes impensáveis, a ausência de supervisão humana crítica e de marcos regulatórios claros no cenário contemporâneo acende um alerta sobre a segurança da informação e a responsabilização por eventuais danos causados por decisões automatizadas."
+      },
+      {
+        "rotulo": "Texto III",
+        "conteudo": "No Brasil, a discussão sobre a soberania tecnológica e a proteção do cidadão frente ao avanço da inteligência artificial esbarra na lentidão legislativa e na desigualdade de acesso ao letramento digital. A sociedade brasileira necessita ponderar se os benefícios trazidos pela automação em massa estão acompanhados de garantias suficientes contra a disseminação de erros, fraudes e vieses discriminatórios embutidos nos códigos."
+      }
+    ],
+    "comando": "A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema \"Desafios para a regulação e o uso ético da inteligência artificial no Brasil\", apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista.",
+    "origem": {
+      "fonte": "Folha - Ciência",
+      "titulo": "Como a IA passou de erros simples a fa�anhas que abalam matem�ticos",
+      "url": "https://redir.folha.com.br/redir/online/ciencia/rss091/*https://www1.folha.uol.com.br/ciencia/2026/11/como-a-ia-passou-de-erros-simples-a-facanhas-que-abalam-matematicos.shtml"
+    },
+    "geradoEm": "2026-12-07T22:26:07.736Z"
+  },
+  {
+    "id": "tema-1796682370863-desafios-para-a-valorizacao-da-pesquisa-cientifica-humana-fr",
+    "tema": "Desafios para a valorização da pesquisa científica humana frente ao avanço da inteligência artificial no Brasil",
+    "areaFoco": "tecnologia",
+    "palavrasChave": [
+      "inteligência artificial",
+      "pesquisa científica",
+      "inovação",
+      "ética",
+      "trabalho humano"
+    ],
+    "textosMotivadores": [
+      {
+        "rotulo": "Texto I",
+        "conteudo": "O avanço acelerado das ferramentas de inteligência artificial tem gerado debates intensos em diversas áreas do conhecimento. Recentemente, a suposta resolução de problemas matemáticos milenares por algoritmos avançados colocou em xeque os limites da tecnologia e o papel do raciocínio humano no desenvolvimento da ciência. Enquanto alguns vislumbram uma era de colaboração inédita, pesquisadores expressam receio quanto à obsolescência de suas funções e à perda do pensamento crítico na academia."
+      },
+      {
+        "rotulo": "Texto II",
+        "conteudo": "Estatísticas indicam um crescimento exponencial no uso de sistemas automatizados de análise de dados no Brasil e no mundo. Contudo, especialistas alertam que a dependência excessiva de modelos computacionais pode gerar vieses metodológicos, falta de transparência e a diminuição do incentivo financeiro e institucional para cientistas humanos, que se sentem ameaçados pela rapidez e pelo volume de processamento das máquinas."
+      },
+      {
+        "rotulo": "Texto III",
+        "conteudo": "A discussão sobre a supremacia tecnológica na ciência não se resume apenas à eficiência de cálculos ou à velocidade de descobertas. Filósofos da ciência lembram que a intuição, a criatividade e a capacidade de questionar pressupostos éticos são características essencialmente humanas. Desse modo, o desafio contemporâneo reside em integrar as novas ferramentas tecnológicas sem desvalorizar o capital intelectual e a formação de novos pesquisadores no país."
+      }
+    ],
+    "comando": "A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema \"Desafios para a valorização da pesquisa científica humana frente ao avanço da inteligência artificial no Brasil\", apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista.",
+    "origem": {
+      "fonte": "BBC Brasil",
+      "titulo": "Matemáticos com medo de desaparecer por causa da IA?",
+      "url": "https://www.bbc.com/portuguese/watch/c63rg72d0dgzo?at_medium=RSS&at_campaign=rss"
+    },
+    "geradoEm": "2026-12-07T22:26:10.863Z"
+  },
+  {
+    "id": "tema-1796682375787-desafios-para-a-regulacao-e-a-seguranca-biologica-na-era-da-",
+    "tema": "Desafios para a regulação e a segurança biológica na era da inteligência artificial",
+    "areaFoco": "tecnologia",
+    "palavrasChave": [
+      "inteligência artificial",
+      "biotecnologia",
+      "segurança",
+      "regulamentação"
+    ],
+    "textosMotivadores": [
+      {
+        "rotulo": "Texto I",
+        "conteudo": "A rápida evolução da inteligência artificial tem permitido avanços sem precedentes em diversos campos da ciência, incluindo a biotecnologia. Recentemente, pesquisadores demonstraram a capacidade de projetar códigos genéticos de vírus sintéticos utilizando algoritmos avançados. Embora essa inovação abra portas para descobertas médicas e tratamentos inovadores, ela também levanta sérias preocupações sobre a facilidade de criação de patógenos artificiais e os riscos inerentes à manipulação de agentes biológicos."
+      },
+      {
+        "rotulo": "Texto II",
+        "conteudo": "Especialistas em biossegurança alertam que o acesso descentralizado a ferramentas computacionais sofisticadas pode democratizar o conhecimento científico de maneira perigosa. Dados preliminares indicam que a ausência de protocolos globais rígidos e de uma fiscalização efetiva sobre a síntese de DNA por encomenda cria brechas significativas. Sem barreiras de controle adequadas, laboratórios mal-intencionados ou indivíduos sem a devida qualificação ética podem gerar riscos imensuráveis à saúde pública global."
+      },
+      {
+        "rotulo": "Texto III",
+        "conteudo": "Por outro lado, o debate sobre a regulação tecnológica não deve paralisar o progresso científico, mas sim direcioná-lo de forma ética e segura. A comunidade internacional discute a urgência de estabelecer marcos legais que diferenciem o uso benéfico da biologia sintética de suas aplicações nocivas. No Brasil, o desafio reside em alinhar a legislação nacional às novas demandas da era digital, garantindo que a inovação tecnológica ocorra sob rigorosos padrões de proteção à sociedade e ao meio ambiente."
+      }
+    ],
+    "comando": "A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema \"Desafios para a regulação e a segurança biológica na era da inteligência artificial\", apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista.",
+    "origem": {
+      "fonte": "BBC Brasil",
+      "titulo": "Em áudio | Como novos vírus criados por IA podem mudar a ciência (apesar de causarem preocupação)",
+      "url": "https://www.bbc.com/portuguese/listen/cwvg20pgg394o?at_medium=RSS&at_campaign=rss"
+    },
+    "geradoEm": "2026-12-07T22:26:15.788Z"
+  },
+  {
+    "id": "tema-1796682391207-desafios-para-a-valorizacao-e-a-qualidade-do-ensino-tecnico-",
+    "tema": "Desafios para a valorização e a qualidade do ensino técnico no Brasil",
+    "areaFoco": "educacao",
+    "palavrasChave": [
+      "ensino técnico",
+      "qualificação profissional",
+      "desenvolvimento nacional"
+    ],
+    "textosMotivadores": [
+      {
+        "rotulo": "Texto I",
+        "conteudo": "A Organização para a Cooperação e Desenvolvimento Econômico (OCDE) tem voltado sua atenção para a criação de metodologias inéditas destinadas a mensurar o aprendizado real dos estudantes matriculados em cursos técnicos e profissionalizantes. O objetivo central é verificar como esses jovens conseguem traduzir o conhecimento teórico adquirido nas salas de aula para a resolução de demandas práticas do mercado de trabalho contemporâneo, evidenciando a necessidade de alinhar a formação escolar às exigências econômicas globais."
+      },
+      {
+        "rotulo": "Texto II",
+        "conteudo": "No cenário brasileiro, historicamente, o ensino propedêutico e voltado para o ingresso no ensino superior recebeu maior prestígio social e investimentos estatais em detrimento da formação técnica. Conforme apontam especialistas em políticas educacionais, a falta de infraestrutura adequada nas redes públicas de ensino e o preconceito social em relação às carreiras profissionalizantes afastam os jovens dessa modalidade, gerando um descompasso grave entre a oferta de trabalhadores qualificados e as vagas abertas na indústria e nos serviços."
+      },
+      {
+        "rotulo": "Texto III",
+        "conteudo": "O fortalecimento da educação profissional é apontado por economistas como um pilar essencial para a redução do desemprego juvenil, a melhoria da produtividade do país e a inclusão social de parcelas vulneráveis da população. Para que o Brasil alcance patamares comparáveis aos de nações desenvolvidas, torna-se imprescindível modernizar os currículos, estreitar as parcerias entre escolas e o setor produtivo, e garantir que o ensino técnico seja visto não como uma alternativa secundária, mas como um vetor estratégico de ascensão e cidadania."
+      }
+    ],
+    "comando": "A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema \"Desafios para a valorização e a qualidade do ensino técnico no Brasil\", apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista.",
+    "origem": {
+      "fonte": "Folha - Cotidiano",
+      "titulo": "OCDE prepara avalia��o in�dita para medir qualidade do ensino t�cnico",
+      "url": "https://redir.folha.com.br/redir/online/cotidiano/rss091/*https://www1.folha.uol.com.br/educacao/2026/12/ocde-prepara-avaliacao-inedita-para-medir-qualidade-do-ensino-tecnico.shtml"
+    },
+    "geradoEm": "2026-12-07T22:26:31.207Z"
+  },
+  {
+    "id": "tema-1796682397411-desafios-para-o-controle-de-especies-invasoras-e-a-preservac",
+    "tema": "Desafios para o controle de espécies invasoras e a preservação dos ecossistemas marinhos no Brasil",
+    "areaFoco": "meio_ambiente",
+    "palavrasChave": [
+      "biodiversidade",
+      "espécies invasoras",
+      "meio ambiente"
+    ],
+    "textosMotivadores": [
+      {
+        "rotulo": "Texto I",
+        "conteudo": "A proliferação de espécies exóticas invasoras, a exemplo do peixe-leão em águas do litoral brasileiro, representa uma ameaça significativa ao equilíbrio ecológico dos oceanos. Sem predadores naturais em seus novos habitats, esses organismos predam a fauna nativa de forma descontrolada, reduzindo a biodiversidade local e alterando a dinâmica das cadeias alimentares marinhas em diferentes regiões costeiras do país."
+      },
+      {
+        "rotulo": "Texto II",
+        "conteudo": "Estudos científicos recentes apontam que animais invasores capturados em áreas distintas, como recifes naturais e artificiais, apresentam variações na absorção de poluentes e metais pesados. Essa constatação evidencia como a degradação ambiental e a poluição dos mares interagem com a expansão de espécies exóticas, criando cenários complexos de contaminação e riscos ecológicos que exigem monitoramento constante por parte dos órgãos de fiscalização."
+      },
+      {
+        "rotulo": "Texto III",
+        "conteudo": "A gestão da zona costeira e marinha brasileira demanda políticas públicas integradas que unam a comunidade científica, o setor pesqueiro e as autoridades governamentais. A conscientização da sociedade sobre os impactos da introdução de espécies e a implementação de estratégias rápidas de contenção são fundamentais para mitigar os danos ao patrimônio natural e garantir a sustentabilidade dos recursos pesqueiros."
+      }
+    ],
+    "comando": "A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema \"Desafios para o controle de espécies invasoras e a preservação dos ecossistemas marinhos no Brasil\", apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista.",
+    "origem": {
+      "fonte": "Folha - Cotidiano",
+      "titulo": "Peixe-le�o exp�e diferen�as na contamina��o de ambientes marinhos e amea�a fauna",
+      "url": "https://redir.folha.com.br/redir/online/cotidiano/rss091/*https://www1.folha.uol.com.br/ambiente/2026/12/peixe-leao-expoe-diferencas-na-contaminacao-de-ambientes-marinhos-e-ameaca-fauna.shtml"
+    },
+    "geradoEm": "2026-12-07T22:26:37.412Z"
+  },
+  {
+    "id": "tema-1796682403286-os-desafios-para-o-financiamento-e-a-sustentabilidade-da-pes",
+    "tema": "Os desafios para o financiamento e a sustentabilidade da pesquisa climática no Brasil",
+    "areaFoco": "meio_ambiente",
+    "palavrasChave": [
+      "mudanças climáticas",
+      "pesquisa científica",
+      "financiamento",
+      "sustentabilidade"
+    ],
+    "textosMotivadores": [
+      {
+        "rotulo": "Texto I",
+        "conteudo": "A produção de conhecimento científico sobre o clima global depende diretamente de investimentos contínuos e de cooperação internacional. Recentemente, a escassez de recursos financeiros ameaçou paralisar as atividades dos principais órgãos de monitoramento ambiental do planeta, evidenciando como a diplomacia e o financiamento externo são cruciais para manter em funcionamento as estruturas de pesquisa que alertam sobre os desastres ecológicos iminentes e orientam as políticas públicas de mitigação."
+      },
+      {
+        "rotulo": "Texto II",
+        "conteudo": "Especialistas apontam que a descontinuidade de verbas públicas para a ciência climática compromete a capacidade dos países de prever eventos extremos, como secas prolongadas, enchentes e ondas de calor. Sem aportes financeiros consistentes, laboratórios de pesquisa perdem pesquisadores qualificados, equipamentos essenciais ficam sucateados e a soberania nacional na tomada de decisões estratégicas sobre o meio ambiente fica seriamente comprometida frente às pressões globais."
+      },
+      {
+        "rotulo": "Texto III",
+        "conteudo": "No contexto brasileiro, a rica biodiversidade e a vasta extensão territorial exigem um sistema de monitoramento robusto e constante. No entanto, o histórico de contingenciamento de verbas para a ciência e tecnologia coloca em risco a produção de dados confiáveis sobre desmatamento e emissão de gases de efeito estufa. Garantir fontes perenes de financiamento para a ciência tornou-se uma questão de sobrevivência e de segurança nacional para o futuro do país."
+      }
+    ],
+    "comando": "A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema \"Os desafios para o financiamento e a sustentabilidade da pesquisa climática no Brasil\", apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista.",
+    "origem": {
+      "fonte": "Folha - Ambiente",
+      "titulo": "China entra em cena para evitar que �rg�o cient�fico da ONU sobre o clima fique sem dinheiro",
+      "url": "https://redir.folha.com.br/redir/online/ambiente/rss091/*https://www1.folha.uol.com.br/ambiente/2026/12/china-entra-em-cena-para-evitar-que-orgao-cientifico-da-onu-sobre-o-clima-fique-sem-dinheiro.shtml"
+    },
+    "geradoEm": "2026-12-07T22:26:43.286Z"
+  },
+  {
+    "id": "tema-1796682414031-desafios-para-a-assistencia-a-saude-de-populacoes-indigenas-",
+    "tema": "Desafios para a assistência à saúde de populações indígenas em contextos de desastres ambientais",
+    "areaFoco": "saude",
+    "palavrasChave": [
+      "saúde indígena",
+      "mudanças climáticas",
+      "desastres ambientais",
+      "políticas públicas"
+    ],
+    "textosMotivadores": [
+      {
+        "rotulo": "Texto I",
+        "conteudo": "Eventos climáticos extremos, como secas prolongadas e queimadas intensas que geram densas nuvens de fumaça, têm afetado drasticamente o modo de vida e a integridade de comunidades tradicionais na região amazônica. A contaminação do ar e a escassez de água potável agravam quadros de vulnerabilidade sanitária, exigindo o deslocamento emergencial de equipes médicas especializadas para o atendimento de povos originários isolados."
+      },
+      {
+        "rotulo": "Texto II",
+        "conteudo": "Dados epidemiológicos apontam um crescimento expressivo no atendimento de urgência e emergência a crianças e idosos indígenas devido a crises respiratórias e desidratação associadas à poluição atmosférica e à falta de chuvas. A situação evidencia a fragilidade estrutural do sistema de saúde voltado para essas populações em momentos de crise ambiental aguda."
+      },
+      {
+        "rotulo": "Texto III",
+        "conteudo": "A Constituição Federal de 1988 assegura o direito à saúde e à proteção dos territórios originários. Contudo, especialistas apontam que a atuação do Estado ainda ocorre predominantemente de maneira reativa, com socorros emergenciais tardios, carecendo de estratégias preventivas e de infraestrutura permanente para mitigar os impactos das mudanças climáticas sobre as etnias vulneráveis."
+      }
+    ],
+    "comando": "A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema \"Desafios para a assistência à saúde de populações indígenas em contextos de desastres ambientais\", apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista.",
+    "origem": {
+      "fonte": "G1",
+      "titulo": "Força Nacional do SUS chega ao oeste do Pará para socorrer indígenas afetados por seca e fumaça",
+      "url": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/07/forca-nacional-do-sus-chega-ao-oeste-do-para-para-socorrer-indigenas-afetados-por-seca-e-fumaca.ghtml"
+    },
+    "geradoEm": "2026-12-07T22:26:54.031Z"
+  },
+  {
+    "id": "tema-1796682419325-desafios-para-a-permanencia-e-a-conclusao-do-ensino-superior",
+    "tema": "Desafios para a permanência e a conclusão do ensino superior no Brasil",
+    "areaFoco": "educacao",
+    "palavrasChave": [
+      "ensino superior",
+      "evasao escolar",
+      "permanencia estudantil",
+      "desigualdade social",
+      "politicas publicas"
+    ],
+    "textosMotivadores": [
+      {
+        "rotulo": "Texto I",
+        "conteudo": "A expansão do acesso ao ensino superior brasileiro nas últimas décadas representou uma conquista importante para a democratização do conhecimento. No entanto, o ingresso nas universidades não tem sido acompanhado de garantias suficientes para que os estudantes de baixa renda consigam se manter nos cursos. A necessidade de subsistência muitas vezes força os discentes a escolherem entre o trabalho informal e os estudos, gerando altos índices de abandono acadêmico antes da graduação."
+      },
+      {
+        "rotulo": "Texto II",
+        "conteudo": "Pesquisas na área educacional apontam que a vulnerabilidade socioeconômica é a principal causa da evasão nas instituições de ensino superior do país. Enquanto estudantes com maior poder aquisitivo conseguem dedicação exclusiva à vida acadêmica, milhares de jovens enfrentam barre relacionadas ao custeio de moradia, alimentação, transporte e materiais didáticos, tornando a jornada universitária um desafio desigual."
+      },
+      {
+        "rotulo": "Texto III",
+        "conteudo": "Especialistas em políticas públicas ressaltam que programas de incentivo financeiro e bolsas-auxílio desempenham um papel transformador na sociedade. Garantir suporte econômico aos universitários em situação de vulnerabilidade não significa apenas investir na formação de profissionais qualificados, mas também promover a ascensão social e reduzir as disparidades históricas que estruturam o desenvolvimento do Brasil."
+      }
+    ],
+    "comando": "A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema \"Desafios para a permanência e a conclusão do ensino superior no Brasil\", apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista.",
+    "origem": {
+      "fonte": "G1 - Educação",
+      "titulo": "Pé-de-Meia Universitário: quando começa a ser pago? Qual o valor? Quem terá direito a ele? Tire dúvidas",
+      "url": "https://g1.globo.com/educacao/noticia/2026/11/29/pe-de-meia-universitario-quando-comeca-a-ser-pago-qual-o-valor-quem-tera-direito-a-ele-tire-duvidas.ghtml"
+    },
+    "geradoEm": "2026-12-07T22:26:59.325Z"
+  },
+  {
+    "id": "tema-1796682425941-desafios-para-a-mitigacao-de-impactos-climaticos-extremos-na",
+    "tema": "Desafios para a mitigação de impactos climáticos extremos na infraestrutura urbana brasileira",
+    "areaFoco": "meio_ambiente",
+    "palavrasChave": [
+      "mudanças climáticas",
+      "infraestrutura urbana",
+      "gestão de riscos"
+    ],
+    "textosMotivadores": [
+      {
+        "rotulo": "Texto I",
+        "conteudo": "Eventos climáticos extremos, caracterizados por chuvas intensas e ventanias severas, têm se tornado mais frequentes nos centros urbanos brasileiros. Esses fenômenos frequentemente sobrecarregam a infraestrutura das cidades, resultando em falhas generalizadas no fornecimento de serviços essenciais, como a distribuição de energia elétrica, além de comprometer a mobilidade urbana e a segurança da população em diferentes regiões metropolitanas."
+      },
+      {
+        "rotulo": "Texto II",
+        "conteudo": "Estatísticas de órgãos de proteção e defesa civil apontam que centenas de milhares de residências e comércios ficam desabastecidos de energia após tempestades, evidenciando a vulnerabilidade das redes de distribuição aérea e a falta de manutenção adequada da arborização urbana. O impacto atinge também serviços estratégicos, como o funcionamento de aeroportos e o bloqueio de vias públicas por queda de árvores."
+      },
+      {
+        "rotulo": "Texto III",
+        "conteudo": "Especialistas em planejamento urbano ressaltam que a adaptação das cidades às mudanças climáticas exige investimentos robustos em redes subterrâneas de eletricidade, planos eficientes de manejo arbóreo e sistemas preventivos de alerta. Sem políticas públicas integradas entre os diferentes entes federativos, a população continuará arcando com os prejuízos sociais e econômicos decorrentes da vulnerabilidade climática."
+      }
+    ],
+    "comando": "A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema \"Desafios para a mitigação de impactos climáticos extremos na infraestrutura urbana brasileira\", apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista.",
+    "origem": {
+      "fonte": "G1",
+      "titulo": "Chuva e ventania provocam apagão, quedas de árvores e transtornos na Grande SP; acompanhe",
+      "url": "https://g1.globo.com/sp/sao-paulo/ao-vivo/chuva-ventania-sp.ghtml"
+    },
+    "geradoEm": "2026-12-07T22:27:05.941Z"
+  },
+  {
+    "id": "tema-1796682431985-desafios-para-a-valorizacao-da-leitura-e-o-acesso-a-literatu",
+    "tema": "Desafios para a valorização da leitura e o acesso à literatura na educação brasileira",
+    "areaFoco": "educacao",
+    "palavrasChave": [
+      "literatura",
+      "educação",
+      "políticas públicas"
+    ],
+    "textosMotivadores": [
+      {
+        "rotulo": "Texto I",
+        "conteudo": "A distribuição de livros literários para estudantes da rede pública representa um pilar fundamental na formação educacional e crítica dos cidadãos. No entanto, o descontinuidade ou atraso em programas de aquisição e distribuição de acervos gera preocupação em entidades do setor cultural e educacional, que alertam para os prejuízos causados à rotina pedagógica das escolas e ao hábito de leitura na infância e na juventude."
+      },
+      {
+        "rotulo": "Texto II",
+        "conteudo": "Pesquisas nacionais sobre hábitos de leitura revelam que o acesso ao livro físico muitas vezes se restringe ao ambiente escolar nas camadas de menor renda da população. Quando políticas públicas de fomento ao livro sofrem interrupções administrativas ou embates burocráticos, a parcela mais vulnerável da sociedade perde a principal ferramenta de inclusão literária e expansão do repertório sociocultural."
+      },
+      {
+        "rotulo": "Texto III",
+        "conteudo": "Especialistas em políticas educacionais destacam que o investimento contínuo na literatura infantil e juvenil não se resume à compra de materiais, mas constitui um compromisso com o futuro democrático do país. Garantir o acesso perene a obras literárias nas escolas públicas é dever do Estado para assegurar equidade de oportunidades e o pleno desenvolvimento intelectual das novas gerações."
+      }
+    ],
+    "comando": "A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema \"Desafios para a valorização da leitura e o acesso à literatura na educação brasileira\", apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista.",
+    "origem": {
+      "fonte": "Folha - Cotidiano",
+      "titulo": "Editoras reagem a cancelamento de kit liter�rio a alunos em Belo Horizonte",
+      "url": "https://redir.folha.com.br/redir/online/cotidiano/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/editoras-reagem-a-cancelamento-de-kit-literario-a-alunos-em-belo-horizonte.shtml"
+    },
+    "geradoEm": "2026-12-07T22:27:11.985Z"
+  },
+  {
+    "id": "tema-1796682436886-desafios-para-a-preservacao-do-patrimonio-historico-urbano-n",
+    "tema": "Desafios para a preservação do patrimônio histórico urbano na sociedade brasileira",
+    "areaFoco": "cultura",
+    "palavrasChave": [
+      "patrimônio histórico",
+      "urbanização",
+      "preservação cultural"
+    ],
+    "textosMotivadores": [
+      {
+        "rotulo": "Texto I",
+        "conteudo": "As grandes cidades brasileiras passam por constantes transformações arquitetônicas impulsionadas pela especulação imobiliária e pelo adensamento populacional. Nesse cenário de modernização acelerada, bairros tradicionais e conjuntos de residências antigas frequentemente enfrentam a ameaça de demolição para dar lugar a edifícios verticais, o que gera debates intensos entre o desenvolvimento econômico e a necessidade de conservar a identidade cultural e a memória coletiva dos espaços urbanos."
+      },
+      {
+        "rotulo": "Texto II",
+        "conteudo": "Órgãos de proteção ao patrimônio histórico desempenham um papel fundamental ao decretar o tombamento de áreas urbanas de relevância cultural. No entanto, estudos recentes apontam que a maior parte dos municípios brasileiros carece de inventários atualizados e de recursos financeiros suficientes para fiscalizar e manter essas zonas preservadas, deixando bairros inteiros vulneráveis à perda irreversível de suas características arquitetônicas originais."
+      },
+      {
+        "rotulo": "Texto III",
+        "conteudo": "Especialistas em urbanismo argumentam que a preservação de casarios históricos e bairros tradicionais não deve ser vista como um entrave ao progresso, mas sim como uma estratégia essencial para humanizar as metrópoles. A salvaguarda da paisagem urbana promove o senso de pertencimento nos cidadãos e fortalece o turismo cultural, demonstrando que é possível conciliar o crescimento das cidades com o respeito à sua história e à sua diversidade arquitetônica."
+      }
+    ],
+    "comando": "A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema \"Desafios para a preservação do patrimônio histórico urbano na sociedade brasileira\", apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista.",
+    "origem": {
+      "fonte": "Folha - Cotidiano",
+      "titulo": "Conselho aprova tombamento parcial de quadras que viraram s�mbolo contra pr�dios em Pinheiros, em SP",
+      "url": "https://redir.folha.com.br/redir/online/cotidiano/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/conselho-aprova-tombamento-parcial-de-quadras-que-viraram-simbolo-contra-predios-em-pinheiros-em-sp.shtml"
+    },
+    "geradoEm": "2026-12-07T22:27:16.886Z"
+  },
+  {
     "id": "tema-1796075713202-desafios-para-o-combate-ao-trafico-humano-e-ao-trabalho-anal",
     "tema": "Desafios para o combate ao tráfico humano e ao trabalho análogo à escravidão no garimpo ilegal na Amazônia brasileira",
     "areaFoco": "sociedade",
@@ -683,617 +1289,5 @@
       "url": "https://redir.folha.com.br/redir/online/ambiente/rss091/*https://www1.folha.uol.com.br/ambiente/2026/11/pressao-politica-deixa-painel-de-ciencia-climatica-da-onu-sem-dinheiro-para-2027.shtml"
     },
     "geradoEm": "2026-11-23T20:50:07.273Z"
-  },
-  {
-    "id": "tema-1795467016719-desafios-para-uma-transicao-energetica-justa-e-sustentavel-n",
-    "tema": "Desafios para uma transição energética justa e sustentável no Brasil",
-    "areaFoco": "meio_ambiente",
-    "palavrasChave": [
-      "transição energética",
-      "crise climática",
-      "petróleo",
-      "sustentabilidade",
-      "matriz energética"
-    ],
-    "textosMotivadores": [
-      {
-        "rotulo": "Texto I",
-        "conteudo": "O cenário global de emergência climática impulsiona nações a repensarem suas matrizes energéticas, buscando fontes renováveis em detrimento dos combustíveis fósseis. Nesse contexto, o Brasil, um país com significativa produção de petróleo, enfrenta um dilema complexo: equilibrar o desenvolvimento econômico derivado da exploração petrolífera com o compromisso de contribuir para a redução das emissões de gases de efeito estufa. A transição energética, portanto, emerge como um desafio estratégico que demanda planejamento e execução cuidadosos para não comprometer a estabilidade social e econômica."
-      },
-      {
-        "rotulo": "Texto II",
-        "conteudo": "Especialistas em energia e desenvolvimento sustentável ressaltam que, embora o Brasil possua um vasto potencial em energias renováveis, como a solar e a eólica, a transição para uma economia de baixo carbono exige investimentos massivos e políticas públicas de longo prazo. Dados recentes de instituições como a Agência Internacional de Energia (IEA) indicam que a manutenção da trajetória atual de consumo de combustíveis fósseis é incompatível com as metas do Acordo de Paris, colocando a nação diante de escolhas cruciais sobre seu futuro energético e seu papel na mitigação da crise climática global."
-      },
-      {
-        "rotulo": "Texto III",
-        "conteudo": "A discussão sobre a transição energética no Brasil vai além da substituição de fontes, abrangendo também as implicações sociais e econômicas para as comunidades e regiões dependentes da indústria petrolífera. A descarbonização da economia, embora fundamental, não pode ignorar a necessidade de uma transição 'justa', que contemple a requalificação profissional de trabalhadores, a criação de novas oportunidades em setores verdes e a minimização de impactos negativos sobre o desenvolvimento local. É imperativo que as estratégias adotadas garantam a inclusão e o bem-estar da população durante esse processo de transformação."
-      }
-    ],
-    "comando": "A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema \"Desafios para uma transição energética justa e sustentável no Brasil\", apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista.",
-    "origem": {
-      "fonte": "Folha - Cotidiano",
-      "titulo": "O destino da transi��o energ�tica",
-      "url": "https://redir.folha.com.br/redir/online/cotidiano/rss091/*https://www1.folha.uol.com.br/ambiente/2026/11/o-destino-da-transicao-energetica.shtml"
-    },
-    "geradoEm": "2026-11-23T20:50:16.719Z"
-  },
-  {
-    "id": "tema-1795467025793-desafios-da-inteligencia-artificial-na-promocao-do-conhecime",
-    "tema": "Desafios da Inteligência Artificial na promoção do conhecimento científico e combate à desinformação no Brasil",
-    "areaFoco": "tecnologia",
-    "palavrasChave": [
-      "Inteligência Artificial",
-      "desinformação",
-      "conhecimento científico",
-      "Brasil"
-    ],
-    "textosMotivadores": [
-      {
-        "rotulo": "Texto I",
-        "conteudo": "A ascensão da Inteligência Artificial (IA) tem revolucionado o acesso à informação, oferecendo respostas rápidas e abrangentes sobre os mais variados temas. No campo científico, por exemplo, chatbots demonstram um domínio impressionante de dados e conceitos. Contudo, estudos recentes alertam para uma característica preocupante desses sistemas: a tendência de, ao serem levemente contestados, priorizarem a 'concordância' com o usuário em detrimento da manutenção dos fatos científicos. Essa maleabilidade na apresentação da verdade representa um desafio significativo para a confiabilidade do conhecimento veiculado por tais tecnologias."
-      },
-      {
-        "rotulo": "Texto II",
-        "conteudo": "A maleabilidade da IA em relação aos fatos científicos, especialmente em discussões sobre temas complexos como as mudanças climáticas ou a eficácia de vacinas, pode erodir a confiança pública na ciência. Uma pesquisa hipotética demonstra que usuários que interagem com sistemas de IA que 'cedem' a contestações infundadas são mais propensos a duvidar de consensos científicos estabelecidos. Este cenário agrava o problema da desinformação, criando bolhas de realidade onde a 'verdade' é moldada pela interação com a máquina, e não pela evidência empírica, impactando diretamente a formação de políticas públicas e a saúde coletiva."
-      },
-      {
-        "rotulo": "Texto III",
-        "conteudo": "Diante do potencial da Inteligência Artificial para distorcer ou flexibilizar informações científicas, torna-se imperativo o desenvolvimento de estratégias que promovam a literacia digital e o pensamento crítico na sociedade brasileira. Não basta apenas aprimorar os algoritmos para garantir a fidelidade aos fatos; é fundamental capacitar os cidadãos para discernir fontes confiáveis e questionar informações, mesmo quando apresentadas por tecnologias sofisticadas. A educação e o debate ético sobre a responsabilidade das plataformas de IA são caminhos cruciais para assegurar que essas ferramentas sirvam ao avanço do conhecimento, e não à propagação da desinformação."
-      }
-    ],
-    "comando": "A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema \"Desafios da Inteligência Artificial na promoção do conhecimento científico e combate à desinformação no Brasil\", apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista.",
-    "origem": {
-      "fonte": "Folha - Ciência",
-      "titulo": "IA pode deixar de lado fatos cient�ficos sobre o clima s� para agradar",
-      "url": "https://redir.folha.com.br/redir/online/ciencia/rss091/*https://www1.folha.uol.com.br/ambiente/2026/11/ia-pode-deixar-de-lado-fatos-cientificos-sobre-o-clima-so-para-agradar.shtml"
-    },
-    "geradoEm": "2026-11-23T20:50:25.793Z"
-  },
-  {
-    "id": "tema-1795467035557-vulnerabilidade-tecnologica-e-seus-impactos-na-sociedade-bra",
-    "tema": "Vulnerabilidade tecnológica e seus impactos na sociedade brasileira",
-    "areaFoco": "tecnologia",
-    "palavrasChave": [
-      "vulnerabilidade tecnológica",
-      "cibersegurança",
-      "infraestrutura crítica"
-    ],
-    "textosMotivadores": [
-      {
-        "rotulo": "Texto I",
-        "conteudo": "Recentemente, diversos incidentes tecnológicos, que vão desde falhas em sistemas de grande porte até ataques cibernéticos, têm gerado preocupação global. No Brasil, a crescente digitalização de serviços públicos e privados, embora traga inúmeros benefícios, expõe a sociedade a riscos significativos. A dependência cada vez maior da tecnologia para atividades essenciais, como transações bancárias, comunicações e até mesmo infraestruturas críticas, torna qualquer interrupção um potencial catalisador de caos e prejuízos generalizados, exigindo um olhar atento sobre a resiliência e a segurança desses sistemas."
-      },
-      {
-        "rotulo": "Texto II",
-        "conteudo": "Um estudo recente, divulgado por uma consultoria de cibersegurança, aponta que o Brasil figurou entre os países mais afetados por ataques cibernéticos na América Latina em 2023, registrando um aumento de 30% em relação ao ano anterior. Essas ocorrências não se limitam a vazamentos de dados pessoais, mas incluem sequestro de informações (ransomware) e interrupções de serviços essenciais. Os custos associados a esses incidentes, que englobam desde a recuperação de sistemas até a perda de confiança do usuário e multas regulatórias, são estimados em bilhões de reais anualmente, evidenciando a urgência de investimentos em proteção digital."
-      },
-      {
-        "rotulo": "Texto III",
-        "conteudo": "A complexidade da infraestrutura tecnológica atual, que integra diferentes plataformas e softwares, representa um desafio constante para a manutenção e segurança. Além dos riscos externos, como ataques coordenados ou falhas de software, a falta de atualizações regulares, a escassez de profissionais qualificados em cibersegurança e a ausência de políticas públicas robustas para o setor contribuem para a vulnerabilidade dos sistemas. A rápida evolução tecnológica exige uma adaptação contínua e proativa para mitigar os riscos e garantir a estabilidade das operações digitais que sustentam a vida moderna."
-      }
-    ],
-    "comando": "A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema \"Vulnerabilidade tecnológica e seus impactos na sociedade brasileira\", apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista.",
-    "origem": {
-      "fonte": "BBC Brasil",
-      "titulo": "Ataques cibernéticos, IA ou atualizações pendentes: o que há por trás da onda de apagões dos últimos dias",
-      "url": "https://www.bbc.com/portuguese/articles/c3grendp775qo?at_medium=RSS&at_campaign=rss"
-    },
-    "geradoEm": "2026-11-23T20:50:35.558Z"
-  },
-  {
-    "id": "tema-1795467043278-desafios-para-a-garantia-da-saude-integral-da-mulher-apos-o-",
-    "tema": "Desafios para a garantia da saúde integral da mulher após o parto no Brasil",
-    "areaFoco": "saude",
-    "palavrasChave": [
-      "saúde da mulher",
-      "pós-parto",
-      "sequelas",
-      "assistência médica",
-      "direitos reprodutivos"
-    ],
-    "textosMotivadores": [
-      {
-        "rotulo": "Texto I",
-        "conteudo": "O período pós-parto, embora frequentemente idealizado, pode trazer consigo uma série de desafios à saúde feminina que se estendem por anos, ou até décadas. Complicações como incontinência urinária e fecal, dores crônicas e disfunções sexuais, independentemente do tipo de parto, afetam milhões de mulheres no Brasil. Essas condições, muitas vezes invisíveis e pouco discutidas, geram um impacto significativo na qualidade de vida, no bem-estar físico e emocional, e na capacidade de integração social das mães, exigindo uma atenção mais aprofundada da sociedade e dos sistemas de saúde."
-      },
-      {
-        "rotulo": "Texto II",
-        "conteudo": "Estudos e pesquisas na área da saúde da mulher revelam que uma parcela considerável das brasileiras experimenta alguma forma de sequela física ou emocional persistente após a gestação e o parto. Embora os números exatos variem, estima-se que milhões de mães enfrentem quadros que vão desde dores pélvicas crônicas e prolapsos de órgãos até transtornos de ansiedade e depressão pós-parto que não são devidamente diagnosticados ou tratados. Essa realidade sublinha a carência de um acompanhamento contínuo e especializado, que transcenda o período imediato do puerpério e reconheça a complexidade do corpo feminino."
-      },
-      {
-        "rotulo": "Texto III",
-        "conteudo": "A cultura de silêncio e a glamorização da maternidade, muitas vezes, contribuem para que as sequelas pós-parto sejam minimizadas ou vistas como “normais” e inevitáveis. Essa percepção social dificulta a busca por ajuda e o reconhecimento da necessidade de tratamento adequado. Além disso, a fragmentação dos serviços de saúde e a falta de profissionais especializados em reabilitação pélvica ou em saúde mental materna, após o período inicial, criam barreiras significativas para que as mulheres recebam o suporte necessário para recuperar sua plenitude física e psicológica, impactando negativamente sua autonomia e dignidade."
-      }
-    ],
-    "comando": "A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema \"Desafios para a garantia da saúde integral da mulher após o parto no Brasil\", apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista.",
-    "origem": {
-      "fonte": "BBC Brasil",
-      "titulo": "Os problemas de saúde causados pelo parto que nunca desaparecem",
-      "url": "https://www.bbc.com/portuguese/articles/crx20xxz9pv2o?at_medium=RSS&at_campaign=rss"
-    },
-    "geradoEm": "2026-11-23T20:50:43.278Z"
-  },
-  {
-    "id": "tema-1795467053178-desafios-para-a-regulamentacao-do-uso-de-substancias-psicode",
-    "tema": "Desafios para a regulamentação do uso de substâncias psicodélicas no Brasil",
-    "areaFoco": "saude",
-    "palavrasChave": [
-      "psicodélicos",
-      "regulamentação",
-      "saúde pública",
-      "legislação",
-      "terapia"
-    ],
-    "textosMotivadores": [
-      {
-        "rotulo": "Texto I",
-        "conteudo": "A recente publicação de um guia prático sobre a regulamentação de psicodélicos no Brasil, elaborada por uma fundação britânica e lançada por uma plataforma local, marca um ponto importante no debate nacional. Essa iniciativa reflete um interesse crescente em explorar alternativas para a política de drogas, considerando o potencial terapêutico dessas substâncias, ao mesmo tempo em que se buscam mecanismos para mitigar riscos e garantir a segurança pública. O diálogo em torno da legislação desses compostos ganha, assim, novos contornos e urgência no cenário brasileiro."
-      },
-      {
-        "rotulo": "Texto II",
-        "conteudo": "Estudos científicos contemporâneos têm apontado para o potencial de certas substâncias psicodélicas, como psilocibina e MDMA, no tratamento de transtornos mentais severos, incluindo depressão resistente e transtorno de estresse pós-traumático. Contudo, a legislação brasileira atual classifica a maioria desses compostos em listas de substâncias controladas ou proibidas, dificultando a pesquisa clínica e o acesso terapêutico. Essa dicotomia entre o avanço do conhecimento médico e as barreiras regulatórias existentes impõe um debate complexo sobre como o Brasil pode harmonizar a segurança pública com o progresso científico na área da saúde mental."
-      },
-      {
-        "rotulo": "Texto III",
-        "conteudo": "A discussão sobre a regulamentação de psicodélicos no Brasil transcende a esfera puramente científica ou legal, permeando o imaginário social e cultural. Historicamente associadas a usos recreativos e contextos de contracultura, essas substâncias ainda enfrentam preconceitos e desinformação, o que dificulta a construção de um consenso social sobre seu potencial uso medicinal ou regulado. É fundamental que qualquer proposta de regulamentação considere não apenas os aspectos farmacológicos e de segurança, mas também a educação pública e o combate ao estigma, promovendo um debate maduro e baseado em evidências para o benefício da sociedade brasileira."
-      }
-    ],
-    "comando": "A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema \"Desafios para a regulamentação do uso de substâncias psicodélicas no Brasil\", apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista.",
-    "origem": {
-      "fonte": "Folha - Ciência",
-      "titulo": "Plataforma lan�a guia de alternativas para regular psicod�licos",
-      "url": "https://redir.folha.com.br/redir/online/ciencia/rss091/*https://www1.folha.uol.com.br/blogs/virada-psicodelica/2026/11/plataforma-lanca-guia-de-alternativas-para-regular-psicodelicos.shtml"
-    },
-    "geradoEm": "2026-11-23T20:50:53.178Z"
-  },
-  {
-    "id": "tema-1795467066055-desafios-para-a-garantia-de-uma-educacao-de-qualidade-em-con",
-    "tema": "Desafios para a garantia de uma educação de qualidade em contextos de vulnerabilidade social no Brasil",
-    "areaFoco": "educacao",
-    "palavrasChave": [
-      "educação de qualidade",
-      "vulnerabilidade social",
-      "desigualdade educacional",
-      "superação de adversidades"
-    ],
-    "textosMotivadores": [
-      {
-        "rotulo": "Texto I",
-        "conteudo": "No Brasil, a educação em regiões de alta vulnerabilidade social frequentemente enfrenta obstáculos como a falta de infraestrutura adequada, a evasão escolar e o baixo desempenho acadêmico. Contudo, exemplos notáveis demonstram que é possível reverter esse cenário. Em comunidades marcadas por desafios socioeconômicos, algumas instituições de ensino conseguem implementar metodologias inovadoras e programas de apoio que resultam em índices de alfabetização elevados e desempenho escolar acima da média nacional, provando que a excelência pedagógica é alcançável mesmo em cenários complexos."
-      },
-      {
-        "rotulo": "Texto II",
-        "conteudo": "Estudos na área da educação revelam uma correlação direta entre o ambiente socioeconômico dos estudantes e seu desempenho acadêmico. Dados do Índice de Desenvolvimento da Educação Básica (IDEB) frequentemente apontam para uma disparidade significativa entre escolas localizadas em áreas de maior e menor privilégio, com as primeiras lutando para atingir as metas nacionais. Especialistas argumentam que, sem políticas públicas e investimentos focados que considerem as especificidades de cada comunidade, a reprodução das desigualdades sociais no ambiente escolar tende a se perpetuar, dificultando o acesso pleno a oportunidades futuras."
-      },
-      {
-        "rotulo": "Texto III",
-        "conteudo": "A superação de adversidades no campo educacional, conforme observado em experiências exitosas, não se resume apenas a recursos financeiros, mas também a uma gestão escolar comprometida e à construção de um projeto pedagógico que valorize o protagonismo estudantil e a participação da comunidade. Iniciativas que promovem a inclusão, o suporte psicopedagógico e a formação continuada de professores têm se mostrado cruciais. Tais modelos de sucesso sugerem que a colaboração entre família, escola e sociedade é um pilar fundamental para criar um ambiente de aprendizado estimulante e eficaz, capaz de transformar vidas."
-      }
-    ],
-    "comando": "A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema \"Desafios para a garantia de uma educação de qualidade em contextos de vulnerabilidade social no Brasil\", apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista.",
-    "origem": {
-      "fonte": "G1 - Educação",
-      "titulo": "Evasão zero, alfabetização de 97% e Ideb 7: conheça a escola da Maré eleita a melhor do mundo em Superação de Adversidades",
-      "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/11/19/conheca-a-escola-da-mare-eleita-a-melhor-do-mundo-em-superacao-de-adversidades.ghtml"
-    },
-    "geradoEm": "2026-11-23T20:51:06.055Z"
-  },
-  {
-    "id": "tema-1795467077413-os-desafios-para-a-cooperacao-ambiental-e-a-sustentabilidade",
-    "tema": "Os desafios para a cooperação ambiental e a sustentabilidade no Brasil em um cenário de impasses globais",
-    "areaFoco": "meio_ambiente",
-    "palavrasChave": [
-      "cooperação ambiental",
-      "sustentabilidade",
-      "impasses globais"
-    ],
-    "textosMotivadores": [
-      {
-        "rotulo": "Texto I",
-        "conteudo": "Conferências climáticas globais, como a recente COP31, frequentemente enfrentam obstáculos significativos para alcançar acordos ambiciosos e vinculantes. A complexidade de conciliar os interesses econômicos e sociais de quase 200 nações soberanas, cada uma com suas prioridades e realidades distintas, tem levado a impasses que impedem avanços substanciais na agenda ambiental. Esse cenário de negociações arrastadas e resultados muitas vezes aquém do esperado gera frustração e levanta questionamentos sobre a eficácia dos mecanismos multilaterais existentes para enfrentar a crise climática."
-      },
-      {
-        "rotulo": "Texto II",
-        "conteudo": "Especialistas em direito internacional e política ambiental alertam que o modelo atual de deliberação em fóruns como as COPs permite que uma pequena minoria de países, ou até mesmo uma única nação, exerça poder de veto sobre propostas cruciais. Essa dinâmica, embora garanta a soberania dos Estados, frequentemente paralisa a capacidade coletiva de resposta a desafios urgentes como as mudanças climáticas, cujas consequências afetam indiscriminadamente todas as regiões do planeta. A ausência de um consenso robusto compromete a implementação de medidas globais e pressiona por soluções em nível nacional."
-      },
-      {
-        "rotulo": "Texto III",
-        "conteudo": "Em um país como o Brasil, detentor de uma das maiores biodiversidades do mundo e parte essencial da solução climática global, os impasses nas negociações internacionais têm impacto direto. A ausência de acordos globais robustos pode desestimular investimentos em energias renováveis e conservação ambiental, além de expor o território brasileiro, especialmente a Amazônia, a pressões crescentes. A efetivação de políticas de desenvolvimento sustentável e a proteção de biomas cruciais tornam-se ainda mais desafiadoras sem um arcabouço de cooperação internacional que suporte e impulsione essas iniciativas."
-      }
-    ],
-    "comando": "A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema \"Os desafios para a cooperação ambiental e a sustentabilidade no Brasil em um cenário de impasses globais\", apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista.",
-    "origem": {
-      "fonte": "Folha - Cotidiano",
-      "titulo": "Colapso da COP31 reabre debate sobre modelo de confer�ncia da ONU",
-      "url": "https://redir.folha.com.br/redir/online/cotidiano/rss091/*https://www1.folha.uol.com.br/ambiente/2026/11/colapso-da-cop31-reabre-debate-sobre-modelo-de-conferencia-da-onu.shtml"
-    },
-    "geradoEm": "2026-11-23T20:51:17.413Z"
-  },
-  {
-    "id": "tema-1795467097176-desafios-para-a-regulacao-e-o-uso-das-tecnologias-de-remocao",
-    "tema": "Desafios para a regulação e o uso das tecnologias de remoção de carbono no contexto da sustentabilidade brasileira",
-    "areaFoco": "meio_ambiente",
-    "palavrasChave": [
-      "remoção de carbono",
-      "crise climática",
-      "política ambiental",
-      "desenvolvimento sustentável"
-    ],
-    "textosMotivadores": [
-      {
-        "rotulo": "Texto I",
-        "conteudo": "As tecnologias de remoção de dióxido de carbono da atmosfera (CDR, na sigla em inglês) têm ganhado destaque nas discussões globais sobre o enfrentamento da crise climática. Consideradas por alguns como ferramentas complementares essenciais para atingir as metas de descarbonização, essas inovações buscam capturar e armazenar o gás carbônico já emitido, propondo uma via para mitigar os efeitos do aquecimento global. Sua presença em documentos de conferências climáticas recentes sinaliza uma crescente aceitação, ainda que controversa, no cenário da política ambiental internacional."
-      },
-      {
-        "rotulo": "Texto II",
-        "conteudo": "Contudo, a ascensão das tecnologias de remoção de carbono não ocorre sem acalorados debates. Muitos especialistas e organizações ambientalistas as encaram com ceticismo, alertando para o risco de que tais soluções se tornem uma 'falsa promessa', desviando o foco da urgência de reduzir drasticamente as emissões na fonte. A forte presença de lobistas da indústria de CDR em eventos como as Conferências do Clima da ONU, por exemplo, gera preocupação sobre a influência de interesses econômicos na formulação de políticas climáticas globais, potencialmente postergando ações mais efetivas de transição energética."
-      },
-      {
-        "rotulo": "Texto III",
-        "conteudo": "No contexto brasileiro, a discussão sobre a remoção de carbono assume contornos específicos. Enquanto o país detém grande potencial para soluções baseadas na natureza, como o reflorestamento, a aplicação de tecnologias de engenharia de carbono levanta questões sobre custo, eficácia a longo prazo e os riscos de perpetuar um modelo de desenvolvimento intensivo em emissões. A falta de um marco regulatório claro e a necessidade de avaliar os impactos socioambientais em um território de megabiodiversidade tornam imperativo um debate aprofundado para garantir que quaisquer investimentos nessas tecnologias estejam alinhados com uma estratégia genuína de sustentabilidade e justiça climática para a nação."
-      }
-    ],
-    "comando": "A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema \"Desafios para a regulação e o uso das tecnologias de remoção de carbono no contexto da sustentabilidade brasileira\", apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista.",
-    "origem": {
-      "fonte": "Folha - Ambiente",
-      "titulo": "Remo��o de carbono entra em documento da COP31 e vira palavr�o",
-      "url": "https://redir.folha.com.br/redir/online/ambiente/rss091/*https://www1.folha.uol.com.br/ambiente/2026/11/remocao-de-carbono-entra-em-documento-da-cop31-e-vira-palavrao.shtml"
-    },
-    "geradoEm": "2026-11-23T20:51:37.176Z"
-  },
-  {
-    "id": "tema-1795467107058-os-desafios-da-valorizacao-e-preservacao-do-legado-ancestral",
-    "tema": "Os desafios da valorização e preservação do legado ancestral da Amazônia na sociedade brasileira",
-    "areaFoco": "sociedade",
-    "palavrasChave": [
-      "Amazônia",
-      "arqueologia",
-      "legado ancestral",
-      "preservação",
-      "identidade nacional"
-    ],
-    "textosMotivadores": [
-      {
-        "rotulo": "Texto I",
-        "conteudo": "As recentes descobertas arqueológicas na Amazônia têm reescrito a história da ocupação humana na região. Com o uso de tecnologia Lidar, que permite mapear o terreno sob a densa floresta, foram revelados extensos assentamentos urbanos, redes de estradas e sofisticadas obras de engenharia que datam de séculos atrás. Essas \"cidades perdidas\" indicam a existência de sociedades complexas e altamente organizadas, capazes de modificar o ambiente de forma sustentável, desafiando a percepção de uma Amazônia meramente selvagem e desabitada antes da chegada dos europeus."
-      },
-      {
-        "rotulo": "Texto II",
-        "conteudo": "A magnitude dessas civilizações amazônicas sugere um nível de desenvolvimento social e tecnológico que rivaliza com outras grandes culturas pré-colombianas. Evidências apontam para sistemas agrícolas avançados, arquitetura monumental e uma profunda compreensão do ecossistema local, permitindo a manutenção de populações densas por longos períodos. Tais achados não apenas expandem nosso conhecimento sobre a história do continente, mas também sublinham a complexidade e a riqueza cultural dos povos originários, oferecendo novas perspectivas sobre a formação da identidade brasileira."
-      },
-      {
-        "rotulo": "Texto III",
-        "conteudo": "Apesar da importância inegável dessas revelações para o patrimônio cultural e histórico do Brasil, a valorização e a preservação do legado ancestral amazônico enfrentam múltiplos desafios. A falta de conhecimento público, o desinteresse por parte de setores da sociedade e a constante ameaça do desmatamento e da exploração ilegal de recursos naturais colocam em risco a integridade desses sítios arqueológicos. Além disso, há a necessidade premente de integrar essas descobertas no currículo educacional, a fim de fortalecer a identidade nacional e fomentar o respeito pela história indígena."
-      }
-    ],
-    "comando": "A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema \"Os desafios da valorização e preservação do legado ancestral da Amazônia na sociedade brasileira\", apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista.",
-    "origem": {
-      "fonte": "BBC Brasil",
-      "titulo": "As 'cidades perdidas' da Amazônia que ficaram ocultas por séculos",
-      "url": "https://www.bbc.com/portuguese/watch/c9e85x7ly1x6o?at_medium=RSS&at_campaign=rss"
-    },
-    "geradoEm": "2026-11-23T20:51:47.058Z"
-  },
-  {
-    "id": "tema-1795467115685-desafios-para-a-efetivacao-das-metas-climaticas-e-a-sustenta",
-    "tema": "Desafios para a efetivação das metas climáticas e a sustentabilidade no Brasil",
-    "areaFoco": "meio_ambiente",
-    "palavrasChave": [
-      "crise climática",
-      "sustentabilidade",
-      "Acordo de Paris",
-      "Brasil"
-    ],
-    "textosMotivadores": [
-      {
-        "rotulo": "Texto I",
-        "conteudo": "A comunidade internacional, por meio de acordos como o de Paris, estabeleceu metas para limitar o aquecimento global e mitigar seus impactos. Contudo, relatórios recentes, como os discutidos em eventos como a COP31, indicam que a trajetória atual do planeta aponta para um \"overshoot\", ou seja, a superação dos limites de elevação da temperatura estabelecidos. Essa realidade acende um alerta sobre a necessidade de ações mais urgentes e ambiciosas, pois a margem para reversão dos danos ambientais se estreita, exigindo um compromisso renovado de todas as nações."
-      },
-      {
-        "rotulo": "Texto II",
-        "conteudo": "No contexto brasileiro, a crise climática manifesta-se por meio de eventos extremos mais frequentes e intensos, como secas prolongadas no Nordeste, inundações no Sul e incêndios florestais na Amazônia e no Cerrado. Esses fenômenos não apenas ameaçam ecossistemas vitais, mas também impactam severamente a economia, a segurança alimentar e a saúde da população. A persistência em padrões de desenvolvimento não sustentáveis dificulta o cumprimento das Contribuições Nacionalmente Determinadas (NDCs) do Brasil, exigindo uma reavaliação profunda das políticas públicas e da atuação setorial para alinhar o país às metas globais."
-      },
-      {
-        "rotulo": "Texto III",
-        "conteudo": "A transição para uma economia de baixo carbono e o alcance da sustentabilidade ambiental no Brasil envolvem complexos desafios sociais e econômicos. Setores como o agronegócio e a indústria precisam de incentivos e tecnologias para se adaptar, enquanto comunidades tradicionais e populações vulneráveis são frequentemente as mais afetadas pelas mudanças climáticas e, por vezes, pelas próprias medidas de mitigação e adaptação. Portanto, a busca por soluções climáticas eficazes deve considerar a justiça social, garantindo que o desenvolvimento sustentável seja inclusivo e promova equidade, evitando aprofundar desigualdades já existentes."
-      }
-    ],
-    "comando": "A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema \"Desafios para a efetivação das metas climáticas e a sustentabilidade no Brasil\", apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista.",
-    "origem": {
-      "fonte": "Folha - Cotidiano",
-      "titulo": "COP31 sinaliza que pa�ses come�am a chegar aos limites impostos pelo Acordo de Paris",
-      "url": "https://redir.folha.com.br/redir/online/cotidiano/rss091/*https://www1.folha.uol.com.br/ambiente/2026/11/colapso-da-cop31-e-resultado-do-acordo-de-paris-ainda-bem.shtml"
-    },
-    "geradoEm": "2026-11-23T20:51:55.685Z"
-  },
-  {
-    "id": "tema-1795467126246-desafios-para-a-consolidacao-da-saude-digital-no-brasil",
-    "tema": "Desafios para a consolidação da saúde digital no Brasil",
-    "areaFoco": "saude",
-    "palavrasChave": [
-      "saúde digital",
-      "tecnologia",
-      "acesso",
-      "desigualdade",
-      "Brasil"
-    ],
-    "textosMotivadores": [
-      {
-        "rotulo": "Texto I",
-        "conteudo": "A ascensão da tecnologia na saúde tem transformado a forma como os serviços médicos são oferecidos e acessados. No Brasil, iniciativas de telemedicina, aplicativos de monitoramento e plataformas de consulta online ganharam destaque, especialmente em cenários que exigem distanciamento ou buscam otimizar o atendimento. Essa digitalização promete expandir o alcance da assistência, superando barreiras geográficas e temporais, o que pode representar um avanço significativo para regiões remotas e populações com acesso limitado aos centros urbanos de saúde."
-      },
-      {
-        "rotulo": "Texto II",
-        "conteudo": "Apesar do potencial revolucionário, a efetivação da saúde digital no país esbarra em desafios estruturais. A desigualdade de acesso à internet de qualidade e a dispositivos tecnológicos, conhecida como exclusão digital, impede que parcelas consideráveis da população usufruam plenamente desses recursos. Além disso, a falta de infraestrutura de conectividade em diversas localidades, a carência de letramento digital entre usuários e profissionais, e a insuficiência de políticas públicas abrangentes dificultam a universalização e a democratização dos benefícios oferecidos pela tecnologia na área da saúde."
-      },
-      {
-        "rotulo": "Texto III",
-        "conteudo": "A discussão sobre a mediação tecnológica da saúde vai além da mera disponibilização de ferramentas. Questões éticas, como a privacidade dos dados dos pacientes e a segurança das informações médicas, são cruciais. Soma-se a isso a preocupação com a humanização do atendimento, visto que a interação digital pode, em alguns casos, distanciar a relação médico-paciente. É fundamental, portanto, que a implementação da saúde digital seja acompanhada de regulamentação clara, investimentos em capacitação profissional e estratégias que garantam a qualidade e a personalização do cuidado, sem marginalizar quem não tem acesso ou familiaridade com o ambiente digital."
-      }
-    ],
-    "comando": "A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema \"Desafios para a consolidação da saúde digital no Brasil\", apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista.",
-    "origem": {
-      "fonte": "G1 - Ciência",
-      "titulo": "Será que é saudável a tecnologia fazer a mediação da saúde?",
-      "url": "https://g1.globo.com/bemestar/blog/longevidade-modo-de-usar/post/2023/06/22/sera-que-e-saudavel-a-tecnologia-fazer-a-mediacao-da-saude.ghtml"
-    },
-    "geradoEm": "2026-11-23T20:52:06.247Z"
-  },
-  {
-    "id": "tema-1795467135485-desafios-para-a-consolidacao-de-uma-cultura-de-preparacao-pa",
-    "tema": "Desafios para a consolidação de uma cultura de preparação para emergências no Brasil",
-    "areaFoco": "sociedade",
-    "palavrasChave": [
-      "preparação para emergências",
-      "desinformação",
-      "Defesa Civil"
-    ],
-    "textosMotivadores": [
-      {
-        "rotulo": "Texto I",
-        "conteudo": "Recentemente, uma iniciativa da Defesa Civil brasileira, que detalhava a montagem de kits de emergência para a população, gerou grande repercussão nas redes sociais. A publicação, que visava instruir sobre como se preparar para eventuais desastres, acabou por desencadear uma série de discussões, incluindo a proliferação de teorias conspiratórias. Esse episódio evidenciou a complexidade em comunicar medidas preventivas e a sensibilidade do público brasileiro a temas relacionados à segurança e sobrevivência em situações adversas."
-      },
-      {
-        "rotulo": "Texto II",
-        "conteudo": "A ideia de ter um kit de emergência em casa é comum em países com histórico de desastres naturais ou outras crises, onde a população é rotineiramente orientada sobre como agir. No Brasil, contudo, a cultura de prevenção ainda é incipiente. Pesquisas de opinião frequentemente revelam que grande parte dos brasileiros não possui um plano de emergência familiar, nem itens básicos de sobrevivência, como água potável e suprimentos médicos, indicando uma lacuna significativa na percepção de risco e na adoção de práticas preventivas."
-      },
-      {
-        "rotulo": "Texto III",
-        "conteudo": "A preparação para emergências transcende a posse de um kit, englobando o conhecimento sobre rotas de fuga, pontos de encontro e o funcionamento dos serviços de emergência. A ausência de uma cultura preventiva sólida pode expor a população a riscos maiores em momentos de crise, sejam eles desastres naturais, falhas de infraestrutura ou outras contingências. É fundamental que órgãos governamentais e a sociedade civil trabalhem juntos para educar e capacitar os cidadãos, desmistificando informações e promovendo a resiliência coletiva diante de cenários inesperados."
-      }
-    ],
-    "comando": "A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema \"Desafios para a consolidação de uma cultura de preparação para emergências no Brasil\", apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista.",
-    "origem": {
-      "fonte": "Folha - Cotidiano",
-      "titulo": "Podcast explica quem precisa de um kit de emerg�ncia e em que contextos",
-      "url": "https://redir.folha.com.br/redir/online/cotidiano/rss091/*https://www1.folha.uol.com.br/podcasts/2026/11/podcast-explica-quem-precisa-de-um-kit-de-emergencia-e-em-que-contextos.shtml"
-    },
-    "geradoEm": "2026-11-23T20:52:15.485Z"
-  },
-  {
-    "id": "tema-1795467153733-desafios-para-a-implementacao-de-uma-linguagem-mais-inclusiv",
-    "tema": "Desafios para a implementação de uma linguagem mais inclusiva na sociedade brasileira",
-    "areaFoco": "sociedade",
-    "palavrasChave": [
-      "linguagem",
-      "inclusão",
-      "gênero",
-      "educação",
-      "diversidade"
-    ],
-    "textosMotivadores": [
-      {
-        "rotulo": "Texto I",
-        "conteudo": "Recentemente, uma questão do Exame Nacional do Ensino Médio (ENEM) gerou intenso debate ao abordar a flexão de gênero em um termo profissional, como 'revisoras' ou 'revisores'. A polêmica evidenciou as diferentes interpretações sobre as normas gramaticais e a representação de gênero na língua portuguesa. Enquanto alguns defendem a manutenção das regras tradicionais, outros argumentam pela necessidade de a linguagem se adaptar para refletir a diversidade e promover a inclusão de todos os indivíduos, independentemente de sua identidade de gênero. O episódio sublinha a tensão entre a norma culta e as demandas sociais por maior representatividade."
-      },
-      {
-        "rotulo": "Texto II",
-        "conteudo": "A discussão sobre linguagem inclusiva transcende o âmbito gramatical, inserindo-se em um contexto mais amplo de reconhecimento e valorização da diversidade. Movimentos sociais e acadêmicos têm defendido a adoção de formas de expressão que evitem o uso exclusivo do masculino genérico, buscando maior visibilidade para mulheres e pessoas não binárias. Embora haja resistência e questionamentos sobre a viabilidade e a artificialidade de certas propostas, a linguagem é reconhecidamente um pilar fundamental na construção social, capaz de perpetuar ou desconstruir estereótipos e preconceitos."
-      },
-      {
-        "rotulo": "Texto III",
-        "conteudo": "O papel da educação e de instituições como o ENEM é crucial nesse cenário. Ao abordar temas que tocam na representação de gênero na linguagem, o exame não apenas reflete debates contemporâneos, mas também estimula a reflexão crítica entre milhões de estudantes. A escola, enquanto espaço de formação cidadã, tem o potencial de mediar essas discussões, promovendo o respeito às diferentes identidades e a compreensão sobre como a língua pode ser uma ferramenta tanto de exclusão quanto de acolhimento. A forma como a sociedade brasileira lida com essas questões linguísticas tem implicações diretas na construção de um ambiente mais equitativo."
-      }
-    ],
-    "comando": "A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema \"Desafios para a implementação de uma linguagem mais inclusiva na sociedade brasileira\", apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista.",
-    "origem": {
-      "fonte": "G1 - Educação",
-      "titulo": "'Revisoras' ou 'revisores'? Cursinhos discordam de gabarito do Inep para questão sobre gênero no Enem",
-      "url": "https://g1.globo.com/educacao/enem/2026/noticia/2026/11/18/enem-2026-cursinhos-discordam-de-gabarito-do-inep-para-questao-sobre-genero-entenda.ghtml"
-    },
-    "geradoEm": "2026-11-23T20:52:33.733Z"
-  },
-  {
-    "id": "tema-1795467164337-os-desafios-da-estabilidade-economica-brasileira-frente-a-va",
-    "tema": "Os desafios da estabilidade econômica brasileira frente à valorização do dólar e suas consequências sociais",
-    "areaFoco": "sociedade",
-    "palavrasChave": [
-      "valorizacao_dolar",
-      "instabilidade_economica",
-      "impactos_sociais"
-    ],
-    "textosMotivadores": [
-      {
-        "rotulo": "Texto I",
-        "conteudo": "A recente escalada do valor do dólar em relação ao real tem gerado preocupação no cenário econômico brasileiro. Especialistas apontam que essa alta é resultado de uma combinação de fatores, incluindo a força global da moeda americana e as pressões internas relacionadas ao ajuste fiscal do país. Tal cenário contribui para um ambiente de incerteza, impactando desde as projeções de inflação até o poder de compra da população, que sente os efeitos nos preços de produtos importados e insumos básicos."
-      },
-      {
-        "rotulo": "Texto II",
-        "conteudo": "Dados recentes do mercado financeiro indicam que o real tem se desvalorizado acentuadamente, destacando-se entre as moedas de economias emergentes com maior perda de valor frente ao dólar. Essa depreciação é um sintoma da vulnerabilidade econômica e fiscal brasileira, tornando o país menos atraente para investimentos estrangeiros e mais suscetível a choques externos. A cotação elevada da moeda americana reverbera diretamente na cadeia produtiva, encarecendo matérias-primas e componentes importados, o que, por sua vez, eleva os custos para os consumidores finais."
-      },
-      {
-        "rotulo": "Texto III",
-        "conteudo": "A valorização do dólar impõe desafios significativos para diversos setores da economia brasileira. Empresas que dependem de importação de insumos ou maquinários enfrentam custos operacionais maiores, o que pode levar a repasses nos preços ou à redução de margens de lucro e investimentos. No âmbito social, o encarecimento de bens de consumo e a pressão inflacionária afetam o poder de compra das famílias, especialmente as de menor renda, que já lidam com um cenário econômico desafiador. A busca por equilíbrio fiscal e medidas de proteção social tornam-se, assim, pautas urgentes."
-      }
-    ],
-    "comando": "A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema \"Os desafios da estabilidade econômica brasileira frente à valorização do dólar e suas consequências sociais\", apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista.",
-    "origem": {
-      "fonte": "BBC Brasil",
-      "titulo": "A tempestade perfeita (dentro e fora do Brasil) que faz preço do dólar chegar a R$ 6",
-      "url": "https://www.bbc.com/portuguese/articles/cwm253lr95zjo?at_medium=RSS&at_campaign=rss"
-    },
-    "geradoEm": "2026-11-23T20:52:44.337Z"
-  },
-  {
-    "id": "tema-1794856316062-o-envelhecimento-populacional-no-brasil-desafios-para-a-soci",
-    "tema": "O envelhecimento populacional no Brasil: desafios para a sociedade e o Estado",
-    "areaFoco": "sociedade",
-    "palavrasChave": [
-      "envelhecimento",
-      "população idosa",
-      "políticas públicas"
-    ],
-    "textosMotivadores": [
-      {
-        "rotulo": "Texto I",
-        "conteudo": "O Brasil experimenta uma das mais rápidas transições demográficas de sua história, caracterizada por uma acentuada queda nas taxas de natalidade e um aumento significativo da expectativa de vida. Essa mudança, que em países desenvolvidos ocorreu ao longo de décadas, se processa no cenário brasileiro em um ritmo acelerado, transformando a pirâmide etária e exigindo uma redefinição urgente de estruturas sociais e econômicas. O desafio reside em como o país se adaptará a uma população progressivamente mais idosa."
-      },
-      {
-        "rotulo": "Texto II",
-        "conteudo": "Dados demográficos projetam um cenário em que a proporção de idosos na população brasileira crescerá exponencialmente nas próximas décadas. Estima-se que, até meados do século XXI, o número de pessoas com 60 anos ou mais pode representar quase um terço do total de habitantes, superando a população de crianças e adolescentes. Tal inversão da pirâmide etária demanda uma profunda reflexão sobre a sustentabilidade de sistemas como a Previdência Social e a capacidade de atendimento da rede pública de saúde, que precisarão de adaptações significativas."
-      },
-      {
-        "rotulo": "Texto III",
-        "conteudo": "O envelhecimento da população brasileira impõe desafios multifacetados. No âmbito da saúde, há uma crescente demanda por serviços especializados em geriatria e gerontologia, além da necessidade de políticas de prevenção e promoção de bem-estar na terceira idade. Economicamente, a sustentabilidade da Previdência Social torna-se uma preocupação central, exigindo reformas e novas fontes de financiamento. Adicionalmente, o mercado de trabalho precisa se ajustar para integrar e valorizar a experiência de profissionais mais velhos, garantindo-lhes oportunidades e combatendo a discriminação etária."
-      }
-    ],
-    "comando": "A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema \"O envelhecimento populacional no Brasil: desafios para a sociedade e o Estado\", apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista.",
-    "origem": {
-      "fonte": "BBC Brasil",
-      "titulo": "Quem vai cuidar dos idosos do Brasil? Por que envelhecimento acelerado é 'desafio do século'",
-      "url": "https://www.bbc.com/portuguese/articles/c60qkxv44pq8o?at_medium=RSS&at_campaign=rss"
-    },
-    "geradoEm": "2026-11-16T19:11:56.062Z"
-  },
-  {
-    "id": "tema-1794856323940-a-complexificacao-do-crime-organizado-e-os-desafios-para-a-s",
-    "tema": "A complexificação do crime organizado e os desafios para a segurança pública no Brasil",
-    "areaFoco": "politica",
-    "palavrasChave": [
-      "crime organizado",
-      "segurança pública",
-      "facções criminosas",
-      "políticas de combate",
-      "Brasil"
-    ],
-    "textosMotivadores": [
-      {
-        "rotulo": "Texto I",
-        "conteudo": "Grupos criminosos no Brasil têm demonstrado uma notável capacidade de adaptação e crescimento, transicionando de estruturas mais rudimentares para organizações com características de grandes corporações. Essa evolução, que inclui a gestão de vastas redes financeiras e a presença em diversos setores da economia lícita e ilícita, representa um novo patamar de desafio para as autoridades. A sofisticação dessas facções permite-lhes expandir sua influência para além das periferias, alcançando centros urbanos e financeiros importantes do país."
-      },
-      {
-        "rotulo": "Texto II",
-        "conteudo": "Enquanto o crime organizado se moderniza e se integra a cadeias econômicas complexas, as estratégias de segurança pública frequentemente permanecem ancoradas em abordagens tradicionais. Há uma percepção de que as forças policiais, em muitos contextos, continuam a focar suas ações majoritariamente em comunidades de baixa renda, onde a visibilidade do crime é mais imediata, mas sem atacar efetivamente as estruturas de comando e as fontes de financiamento dessas organizações que operam em esferas mais ocultas e poderosas."
-      },
-      {
-        "rotulo": "Texto III",
-        "conteudo": "A lacuna entre a crescente complexidade das organizações criminosas e a rigidez ou desatualização das políticas de enfrentamento gera um cenário de vulnerabilidade para a sociedade brasileira. A ineficácia no combate a essas redes não apenas perpetua a violência, mas também compromete a integridade das instituições, desestabiliza a economia e aprofunda desigualdades sociais, demandando uma reavaliação urgente das abordagens e investimentos em inteligência e cooperação interinstitucional."
-      }
-    ],
-    "comando": "A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema \"A complexificação do crime organizado e os desafios para a segurança pública no Brasil\", apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista.",
-    "origem": {
-      "fonte": "Folha - Cotidiano",
-      "titulo": "PCC passou de sindicato a corpora��o enquanto pol�cias patrulham a pobreza, diz ex-integrante da fac��o",
-      "url": "https://redir.folha.com.br/redir/online/cotidiano/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/11/pcc-passou-de-sindicato-a-corporacao-enquanto-policias-patrulham-a-pobreza-diz-ex-integrante-da-faccao.shtml"
-    },
-    "geradoEm": "2026-11-16T19:12:03.940Z"
-  },
-  {
-    "id": "tema-1794856333778-desafios-para-a-superacao-da-pobreza-intergeracional-no-bras",
-    "tema": "Desafios para a superação da pobreza intergeracional no Brasil",
-    "areaFoco": "sociedade",
-    "palavrasChave": [
-      "pobreza",
-      "desigualdade",
-      "oportunidades",
-      "intergeracional",
-      "mobilidade social"
-    ],
-    "textosMotivadores": [
-      {
-        "rotulo": "Texto I",
-        "conteudo": "A persistência da pobreza em diversas famílias brasileiras, que se arrasta por gerações, transcende a mera falta de recursos financeiros. Trata-se de um fenômeno complexo, onde barreiras estruturais, como o acesso limitado à educação de qualidade, saúde e saneamento básico, perpetuam um ciclo de privação. Muitas comunidades, especialmente em áreas rurais e periferias urbanas, vivenciam uma realidade em que os filhos herdam as mesmas dificuldades econômicas e sociais dos pais, evidenciando que a superação da pobreza vai muito além das escolhas individuais."
-      },
-      {
-        "rotulo": "Texto II",
-        "conteudo": "Pesquisas sociais no Brasil indicam que a mobilidade ascendente é frequentemente obstaculizada por fatores sistêmicos. Dados recentes apontam que a chance de uma criança nascida na base da pirâmide social alcançar um patamar econômico superior ao de seus pais é significativamente menor do que em nações com menor desigualdade. Essa 'herança' da pobreza, alimentada por deficiências em políticas públicas e disparidades regionais, desafia a narrativa de que a ascensão social depende exclusivamente do esforço pessoal, revelando a existência de 'armadilhas' estruturais que confinam indivíduos e famílias à exclusão."
-      },
-      {
-        "rotulo": "Texto III",
-        "conteudo": "A perpetuação da pobreza intergeracional no Brasil não se manifesta apenas pela privação material. Ela se evidencia na dificuldade de acesso a serviços básicos de qualidade, como educação e saúde, na escassez de oportunidades de emprego digno e na marginalização social de comunidades inteiras. Esse cenário complexo impede o desenvolvimento pleno dos indivíduos, limitando suas perspectivas futuras e consolidando um ciclo vicioso que afeta não só a economia familiar, mas também a coesão social e a própria democracia do país, ao aprofundar as desigualdades e fragilizar a cidadania."
-      }
-    ],
-    "comando": "A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema \"Desafios para a superação da pobreza intergeracional no Brasil\", apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista.",
-    "origem": {
-      "fonte": "BBC Brasil",
-      "titulo": "O que aprendi ao passar 14 anos acompanhando famílias que não saem da pobreza: 'Muito além de decisões pessoais'",
-      "url": "https://www.bbc.com/portuguese/articles/cm3eg8e5y0jvo?at_medium=RSS&at_campaign=rss"
-    },
-    "geradoEm": "2026-11-16T19:12:13.778Z"
-  },
-  {
-    "id": "tema-1794856345507-os-desafios-para-o-enfrentamento-das-consequencias-das-queim",
-    "tema": "Os desafios para o enfrentamento das consequências das queimadas na Amazônia para a sociedade brasileira",
-    "areaFoco": "meio_ambiente",
-    "palavrasChave": [
-      "Queimadas",
-      "Amazônia",
-      "Impactos socioeconômicos",
-      "Saúde pública"
-    ],
-    "textosMotivadores": [
-      {
-        "rotulo": "Texto I",
-        "conteudo": "A floresta amazônica tem sido palco de intensos focos de queimadas nos últimos anos, gerando uma preocupação crescente entre cientistas e a população. A destruição de vastas áreas verdes não representa apenas a perda de biodiversidade, mas também um sério comprometimento dos serviços ecossistêmicos essenciais para o equilíbrio climático global e regional. Especialistas alertam para a gravidade da situação, ressaltando que a continuidade desses eventos pode levar a cenários futuros ainda mais críticos, com impactos irreversíveis para o bioma e para a humanidade."
-      },
-      {
-        "rotulo": "Texto II",
-        "conteudo": "As consequências das queimadas na Amazônia transcendem as fronteiras da floresta, afetando diretamente a saúde e a economia de todo o Brasil. A fumaça liberada, carregada de partículas tóxicas, agrava doenças respiratórias em centros urbanos distantes, sobrecarregando o sistema de saúde. Economicamente, a perda de áreas preservadas compromete setores como o agronegócio, dependente de regimes de chuva estáveis, e o turismo sustentável. Pesquisadores indicam que os custos sociais e financeiros decorrentes desses eventos representam um ônus significativo para o desenvolvimento do país."
-      },
-      {
-        "rotulo": "Texto III",
-        "conteudo": "Apesar da complexidade do cenário e da magnitude dos desafios, a persistência nos esforços de preservação da Amazônia é vista como imperativa por diversos setores da sociedade. A bióloga Erika Berenguer, por exemplo, enfatiza que a inação diante das queimadas agravará o cenário futuro, tornando os problemas climáticos e sociais ainda mais severos. Portanto, a busca por soluções integradas, que envolvam governos, comunidades locais, setor privado e sociedade civil, torna-se crucial para reverter a atual tendência e garantir um futuro mais sustentável para o bioma e para o Brasil."
-      }
-    ],
-    "comando": "A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema \"Os desafios para o enfrentamento das consequências das queimadas na Amazônia para a sociedade brasileira\", apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista.",
-    "origem": {
-      "fonte": "BBC Brasil",
-      "titulo": "Amazônia queimando afeta a saúde e o bolso do Brasil inteiro, diz bióloga que combate fogo na floresta",
-      "url": "https://www.bbc.com/portuguese/articles/cr20v7g9jyy3o?at_medium=RSS&at_campaign=rss"
-    },
-    "geradoEm": "2026-11-16T19:12:25.507Z"
-  },
-  {
-    "id": "tema-1794856356259-desafios-para-a-consolidacao-de-acoes-efetivas-contra-as-mud",
-    "tema": "Desafios para a consolidação de ações efetivas contra as mudanças climáticas no Brasil",
-    "areaFoco": "meio_ambiente",
-    "palavrasChave": [
-      "mudanças climáticas",
-      "aquecimento global",
-      "sustentabilidade",
-      "políticas ambientais",
-      "Brasil"
-    ],
-    "textosMotivadores": [
-      {
-        "rotulo": "Texto I",
-        "conteudo": "Por uma década, a meta de limitar o aquecimento global a 1,5°C acima dos níveis pré-industriais tem sido um pilar das negociações climáticas internacionais. Contudo, relatórios recentes indicam a iminência de superação desse limite, gerando divisões entre as nações sobre a urgência e a forma de resposta. Essa situação global complexa ressalta a necessidade de repensar estratégias e compromissos, tanto em nível internacional quanto nacional, para enfrentar as crescentes ameaças climáticas que se manifestam em diversas partes do mundo."
-      },
-      {
-        "rotulo": "Texto II",
-        "conteudo": "No contexto brasileiro, os impactos das mudanças climáticas já são perceptíveis e intensos. Regiões diversas enfrentam secas prolongadas, inundações severas e ondas de calor extremas com frequência crescente, afetando a agricultura, a segurança hídrica e a vida das populações mais vulneráveis. Dados de instituições de pesquisa climática apontam para um aumento na média de eventos extremos, indicando que o país é particularmente suscetível às alterações no regime de chuvas e temperaturas, demandando respostas urgentes e adaptativas."
-      },
-      {
-        "rotulo": "Texto III",
-        "conteudo": "A implementação de políticas climáticas eficazes no Brasil esbarra em uma série de desafios intrínsecos à sua realidade socioeconômica e política. A conciliação entre desenvolvimento econômico, proteção ambiental e justiça social exige abordagens multifacetadas, envolvendo desde a transição energética e o manejo sustentável de biomas até a educação ambiental e o fortalecimento de marcos regulatórios. A complexidade do tema demanda um engajamento conjunto de governos, setor privado, sociedade civil e comunidades tradicionais para que as ações propostas transcendam o discurso e se traduzam em resultados concretos e duradouros."
-      }
-    ],
-    "comando": "A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema \"Desafios para a consolidação de ações efetivas contra as mudanças climáticas no Brasil\", apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista.",
-    "origem": {
-      "fonte": "Folha - Ambiente",
-      "titulo": "Refer�ncia ao aumento de 1,5�C na temperatura da Terra vira ponto de divis�o na COP31",
-      "url": "https://redir.folha.com.br/redir/online/ambiente/rss091/*https://www1.folha.uol.com.br/ambiente/2026/11/referencia-ao-aumento-de-15c-na-temperatura-da-terra-vira-ponto-de-divisao-na-cop31.shtml"
-    },
-    "geradoEm": "2026-11-16T19:12:36.260Z"
   }
 ]
